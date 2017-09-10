@@ -89,7 +89,7 @@ Source: https://repology.org
 Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 [Android](Android)        | 3.7    | gcc 4.9 :-1: | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
-[Arch Linux](#arch-linux) | 3.9.2  | gcc 7.1.1  | 5.9.1  | 6.4.2 | 4.9.3  | 2.2.1  | OBS, [AUR](#arch-linux)
+[Arch Linux](#arch-linux) | 3.9.2  | gcc 7.2.0  | 5.9.1  | 6.4.2 | 4.9.3  | 2.2.1  | OBS, [AUR](#arch-linux)
 Debian 8.0                | 3.0.2 :-1: | gcc 4.9.2 :-1: | 5.3.2 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | OBS
 Debian 9.0                | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
 [Debian](#debian) testing | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
