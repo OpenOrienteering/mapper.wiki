@@ -113,6 +113,7 @@ FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 
 * Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
 * Qt < 5.4 does not provide ```qUtf8Printable(const QString &)```.
 * Qt < 5.4 does not provide ```QString::splitRef(...)```.
+* Qt < 5.5 does not provide ```qInfo(...)```.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
 * More providers, packages, versions: https://repology.org/
@@ -131,6 +132,7 @@ Ubuntu 14.04 :-1: | 2.8.12 :-1: | gcc 4.8.2 :-1: | 5.2.1 :-1: | 6.1.3a | 4.8.0  
 * Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
 * Qt < 5.4 does not provide ```qUtf8Printable(const QString &)```.
 * Qt < 5.4 does not provide ```QString::splitRef(...)```.
+* Qt < 5.5 does not provide ```qInfo(...)```.
 * CMake < 3.0 needs a ```windres``` workaround in ```src/CMakeLists.txt``` when locally cross-compiling for windows.
 * CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
 * CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```.
