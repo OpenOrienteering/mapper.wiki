@@ -17,7 +17,7 @@ Includes are separated into up to four blocks:
 3. Includes of third party headers (Qt etc.).
 4. Includes of other headers in this project. Specifiy the path relative to the `src` directory, even if the files is in the same directory.
 
-Inside the blocks, use alphabetic order. (Qt Creator can sort selected lines, shortcut <kbd>Alt+Shift+S</kbd>.)
+Inside the blocks, use alphabetic order. (Qt Creator can sort selected lines, shortcut <kbd>Alt+Shift+S</kbd>.) However, it is preferred to put Qt headers for global definitions (`<Qt>`, `<QtGlobal>` etc.) before Qt headers for particular types (`<QLabel>` etc.).
 
 Include what you use: For any feature you are using, either forward declare the feature if this is possible and sufficient, or include the relevant header. Do not rely on transitive inclusion.
 
