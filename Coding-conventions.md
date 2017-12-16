@@ -1,16 +1,56 @@
 This is a list of coding conventions used by the OpenOrienteering Mapper project, roughly ordered by importance. It is not demanded to obey these rules slavishly, but most of all when changing existing code they should help to retain a clear formatting. 
 
-Not a coding convention, but also important: please make sure to call QObject::tr() on all strings which should be made translatable. You have to do this on the raw strings, not variables, because the translation process involves running a tool on the source files to find out the translatable strings which works only if the method is used this way. 
+## Key guidelines
 
-**File names**:  
-Lowercase with words separated by underscores, for example "some_project_file.cpp" 
+### File names
 
-**Indentation**:  
-Use tabs with a width of 4 
+Use lowercase with words separated by underscores, for example `some_project_file.cpp`.
+Use `.h` for headers, `.cpp` for implemenation.
 
-**Naming**:  
-Variable names are lowercase and words are separated with underscores, method and class names are in camel case. Methods start with a lowercase letter, class names with an uppercase letter. 
+
+### Includes
+
+Includes are separated into up to four blocks: 
+
+1. For `.cpp` files, the include for the respective header. Just the filename, no path.
+2. Includes for standard library headers. Prefer C++ includes over C ones.
+3. Includes of third party headers (Qt etc.).
+4. Includes of other headers in this project. Specifiy the path relative to the `src` directory, even if the files is in the same directory.
+
+Inside the blocks, alphabetic ordering is to be used.
+
+Include what you use: For any feature you are using, either forward declare the feature if this is possible, or include the relevant header. Do not rely on transitive inclusion.
+
+Example for a file called "this_file.cpp":
     
+    #include "this_file.h"
+    
+    #include <memory>
+    #include <cassert>
+    
+    #include <QtGui>
+    #include <liblas/liblas.hpp>
+    
+    #include "core/map.h"
+    #include "gui/map/map_widget.h"
+    
+
+### Indentation
+
+Use tabs with a width of 4.
+
+
+### Naming
+
+* Variable names are lowercase and words are separated with underscores:
+  `num_objects`
+* Class names are in camel case and start with an *uppercase* letter:
+  `PointSymbol`
+* Method names are in camel case and start with a *lowercase* letter:
+  `PointSymbol::setName(const QString& name)`
+
+Example:
+
     class ExampleClass
     {
     public:
@@ -21,10 +61,11 @@ Variable names are lowercase and words are separated with underscores, method an
         int some_integer;
         float degree_of_craziness;
     }
-    
 
-**Braces**:  
-Normally opened on the next line, except in a few cases. Examples: 
+
+### Braces
+
+Braces are normally opened on the next line, except in a few cases. Examples: 
     
     // Normal case
     if (random)
@@ -39,37 +80,57 @@ Normally opened on the next line, except in a few cases. Examples:
     }
     
     // Special case
-    inline void veryShortMethod() {veryShortContent();}
+    inline void veryShortMethod() { veryShortContent(); }
     
 
-**Exceptions**:  
-Are not used, error handling is done via return values. 
+### Exceptions
 
-_Less important stuff_: 
+Avoid exceptions. However, there may be good reasons to use exceptions for unexpected error conditions.
 
-**Includes**:  
-Are separated into up to four blocks: 
 
-  * for source files, the include for the respective header 
-  * includes of C++ headers 
-  * includes of third party headers 
-  * includes of other project headers 
+### Qt5-style `connect()`
 
-Inside the blocks, there are no rules for ordering. 
+Use the pointer-to-member-function style for connects where possible.
 
-Example for a file called "this_file.cpp" 
-    
-    #include "this_file.h"
-    
-    #include <string.h>
-    #include <assert.h>
-    
-    #include <QtGui>
-    #include <liblas/liblas.hpp>
-    
-    #include "map.h"
-    #include "map_widget.h"
-    
 
-**Containers**:  
-The existing code prefers STL containers over Qt containers, but you can use whatever fits better, for example QHash could be a reason to use a Qt container. 
+### Support `const`ness
+
+Provide and use `const` implementations of methods where possible. Similar for `const` references.
+
+
+## Modern C++
+
+### Pointers
+
+Unless interfacing with Qt (QObject ownership), consider using `std::unique_ptr`/`std::make_unique`.
+
+
+### Almost always auto (AAA)
+
+Use of auto for local variables is encouraged.
+
+
+### Lambdas
+
+Use of lambdas for local helpers is encouraged.
+
+
+### 'constexpr', 'noexcept', move-semantics
+
+The proper usage of 'constexpr', 'noexcept' and move-semantics is encouraged.
+
+
+## Auxiliary guidelines
+
+### Containers
+
+* Keep in mind that at least the Android port may run under low memory conditions.
+* Prefer (carefully chosen) standard library containers over Qt containes.
+  * Prefer `std::vector` over QHash and friends for small structures (hint: strong locality, low memory fragmentation).
+  * However, when interfacing with Qt, there is no need to enforce additional conversions.
+* Beware the expensive detaching of implicitly shared Qt containers on some operations, e.g. in range-for loop.
+
+### Think internationalization
+
+Please make sure to use `tr()` on all strings which need to be translated. See [[Translation|Translation#information-for-programmers]] for more information.
+
