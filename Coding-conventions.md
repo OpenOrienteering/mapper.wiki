@@ -17,9 +17,9 @@ Includes are separated into up to four blocks:
 3. Includes of third party headers (Qt etc.).
 4. Includes of other headers in this project. Specifiy the path relative to the `src` directory, even if the files is in the same directory.
 
-Inside the blocks, alphabetic ordering is to be used.
+Inside the blocks, use alphabetic order. (Qt Creator can sort selected lines, shortcut <kbd>Alt+Shift+S</kbd>.)
 
-Include what you use: For any feature you are using, either forward declare the feature if this is possible, or include the relevant header. Do not rely on transitive inclusion.
+Include what you use: For any feature you are using, either forward declare the feature if this is possible and sufficient, or include the relevant header. Do not rely on transitive inclusion.
 
 Example for a file called "this_file.cpp":
     
