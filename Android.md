@@ -1,9 +1,12 @@
 # Difference between mobile platform and desktop version
 
-* Screen size
-* Screen resolution
-* Touch control instead of mouse + keyboard
+* Low screen size
+* High pixel density
+* Touch control and virtual keyboard instead of mouse + physical keyboard
 * Non-traditional file storage
+* Permissions for accessing device features
+* Low resources (RAM, storage)
+* Low CPU power (for a single core)
 
 # File storage
 
