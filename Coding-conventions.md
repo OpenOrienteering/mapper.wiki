@@ -107,7 +107,7 @@ Unless interfacing with Qt (QObject ownership), consider using `std::unique_ptr`
 
 ### Almost always auto (AAA)
 
-Use of auto for local variables is encouraged.
+Use of `auto` for local variables is encouraged.
 
 
 ### Lambdas
@@ -115,9 +115,9 @@ Use of auto for local variables is encouraged.
 Use of lambdas for local helpers is encouraged.
 
 
-### 'constexpr', 'noexcept', move-semantics
+### `constexpr`, `noexcept`, move-semantics
 
-The proper usage of 'constexpr', 'noexcept' and move-semantics is encouraged.
+The proper implementage and usage of `constexpr`, `noexcept` and move semantics is encouraged.
 
 
 ## Auxiliary guidelines
