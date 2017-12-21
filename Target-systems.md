@@ -84,23 +84,22 @@ Qt | [![Arch package](https://repology.org/badge/version-for-repo/arch/qt5-base.
 Source: https://repology.org
 
 
-### Unstable and 0.7.x releases
+### Unstable and 0.8.x releases
 
 Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 [Android](Android)        | 3.7    | gcc 4.9 :-1: | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
 [Arch Linux](#arch-linux) | 3.10.1  | gcc 7.2.1  | 5.10.0  | 6.4.2 | 4.9.3  | 2.2.3  | OBS, [AUR](#arch-linux)
-Debian 8.0                | 3.0.2 :-1: | gcc 4.9.2 :-1: | 5.3.2 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | OBS
-Debian 9.0                | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
-[Debian](#debian) testing :fire: | 3.9.5  | gcc 7.2.0  | 5.9.2  | 6.4.2 | 4.9.3  | 2.2.2  | OBS, [Debian](#debian)failing
-Fedora 23                 | 3.3.2  | gcc 5.1.1  | 5.5.0  | 6.1.3a | 4.9.1  | 2.0.1  | OBS
+[Debian](#debian) 8.0     | 3.0.2 :-1: | gcc 4.9.2 :-1: | 5.3.2 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | OBS
+[Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
+[Debian](#debian) testing :fire: | 3.9.5  | gcc 7.2.0  | 5.9.2  | 6.4.2 | 4.9.3  | 2.2.2  | OBS, [Debian](#debian)
 [Fedora](#fedora) 24      | 3.5.2  | gcc 6.1.1  | 5.6.0  | 6.1.3a | 4.9.2  | 2.0.2  | OBS
 [Fedora](#fedora) 25      | 3.6.2  | gcc 6.2.1  | 5.7.0  | 6.1.3a | 4.9.2  | 2.1.0  | OBS
 [Fedora](#fedora) 26      | 3.8.2  | gcc 7.1.1  | 5.7.1  | 6.4    | 4.9.3  | 2.1.3  | OBS
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
 [Fedora](#fedora) Rawhide :fire: | 3.10.1 | gcc 7.2.1  | 5.9.3  | 6.4.2  | 4.9.3  | 2.2.3  | OBS
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1  | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
-macOS (aka OS X)          | 3.x    | XCode 7.0  | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
+macOS                     | 3.x    | XCode 7.0  | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
 openSUSE Leap 42.1        | 3.3.2  | gcc 5.2.1  | 5.5.0  | 6.1.3a | 4.9.2  | 1.11.3 :-1: | OBS
 openSUSE Leap 42.2        | 3.5.2  | gcc 5.3.1  | 5.6.1  | 6.1.3a | 4.9.2  | 2.1.0  | OBS
 openSUSE Tumbleweed       | 3.7.1  | gcc 6.2.1  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
@@ -111,6 +110,7 @@ Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2  | 6.1.3a | 4.9.3  | 2.1
 FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 | 6.4.2 | 4.9.1 | 2.0.1 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 
+* :fire: On coming linux distributions, the system tests fail on exit. (Actual tests still pass.)
 * CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
 * CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```. Solved by patch.
 * Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
@@ -120,6 +120,16 @@ FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
 * More providers, packages, versions: https://repology.org/
+
+
+### 0.7.0 release
+
+Target System | CMake       | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
+--------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
+Android       | 3.7    | gcc 4.9 :-1: | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
+macOS         | 3.x    | XCode 7.0    | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
+Windows       | 3.7.1  | gcc 5.3.1    | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | OBS/openSUSE Leap 42.2/superbuild
+
 
 ### Limited to 0.6.x releases
 
