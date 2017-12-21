@@ -92,10 +92,13 @@ Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4     
 [Arch Linux](#arch-linux) | 3.10.1  | gcc 7.2.1  | 5.10.0  | 6.4.2 | 4.9.3  | 2.2.3  | OBS, [AUR](#arch-linux)
 Debian 8.0                | 3.0.2 :-1: | gcc 4.9.2 :-1: | 5.3.2 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | OBS
 Debian 9.0                | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
-[Debian](#debian) testing | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
+[Debian](#debian) testing :fire: | 3.9.5  | gcc 7.2.0  | 5.9.2  | 6.4.2 | 4.9.3  | 2.2.2  | OBS, [Debian](#debian)failing
 Fedora 23                 | 3.3.2  | gcc 5.1.1  | 5.5.0  | 6.1.3a | 4.9.1  | 2.0.1  | OBS
 [Fedora](#fedora) 24      | 3.5.2  | gcc 6.1.1  | 5.6.0  | 6.1.3a | 4.9.2  | 2.0.2  | OBS
 [Fedora](#fedora) 25      | 3.6.2  | gcc 6.2.1  | 5.7.0  | 6.1.3a | 4.9.2  | 2.1.0  | OBS
+[Fedora](#fedora) 26      | 3.8.2  | gcc 7.1.1  | 5.7.1  | 6.4    | 4.9.3  | 2.1.3  | OBS
+[Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
+[Fedora](#fedora) Rawhide :fire: | 3.10.1 | gcc 7.2.1  | 5.9.3  | 6.4.2  | 4.9.3  | 2.2.3  | OBS
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1  | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
 macOS (aka OS X)          | 3.x    | XCode 7.0  | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
 openSUSE Leap 42.1        | 3.3.2  | gcc 5.2.1  | 5.5.0  | 6.1.3a | 4.9.2  | 1.11.3 :-1: | OBS
