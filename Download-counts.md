@@ -5,6 +5,19 @@ These are statistics from Github Releases only. There are no download statistics
 
 # Mapper 0.8
 
+## v0.7.93 Preview for v0.8
+
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.93/OpenOrienteering-Mapper-0.7.93-Android-armeabi-v7a.apk.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.93/OpenOrienteering-Mapper-0.7.93-Android-x86.apk.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.93/OpenOrienteering-Mapper-0.7.93-macOS.dmg.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.93/OpenOrienteering-Mapper-master_0.8.20171220-Manual.pdf.svg)
+
+## v0.7.92 Preview for v0.8
+
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.92/OpenOrienteering-Mapper-0.7.92-Android-armeabi-v7a.apk.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.92/OpenOrienteering-Mapper-0.7.92-Android-x86.apk.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.92/OpenOrienteering-Mapper-0.7.92-macOS.dmg.svg)
+
 ## v0.7.92 Preview for v0.8
 
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.92/OpenOrienteering-Mapper-0.7.92-Android-armeabi-v7a.apk.svg)
