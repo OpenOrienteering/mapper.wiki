@@ -84,7 +84,7 @@ OpenOrienteering uses Weblate's free hosting offer for open source projects. You
 
 *Attention: As long as Weblate produces quite different output than the Qt tools (https://github.com/nijel/weblate/issues/1118), it is not recommended to use Qt Linguist: It will lead to some noise in the git change log.*
 
-[Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html) can be installed as part of the [Qt SDK installer](http://www.qt.io/download-open-source/) or as part of Linux distributions' Qt5 development tools packages (e.g. qttools5-dev-tools). Linguist is also included in our [unstable Windows package](http://download.opensuse.org/repositories/home:/dg0yt/Windows/).
+[Qt Linguist](http://doc.qt.io/qt-5/linguist-translators.html) can be installed as part of the [Qt SDK installer](http://www.qt.io/download-open-source/) or as part of Linux distributions' Qt5 development tools packages (e.g. qttools5-dev-tools).
 
 You may either use git to clone our source code repository, or download and extract a [ZIP-Archive of the master branch](https://github.com/OpenOrienteering/mapper/archive/master.zip). For every supported language, there is a .ts-file in the [translations directory](https://github.com/OpenOrienteering/mapper/tree/master/translations/), which contains both the strings to be translated and the actual translations. 
 
