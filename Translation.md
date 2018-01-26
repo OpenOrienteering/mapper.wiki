@@ -121,7 +121,7 @@ Unfortunately, the library's translation is rather incomplete at the moment. So 
 
 ## Information for Programmers
 
-  * Learn about the [Qt translation framework from a programmer's point of view](http://qt-project.org/doc/qt-5.0/qtlinguist/linguist-programmers.html). 
+  * Learn about [Qt's approach to writing source code for translation](http://doc.qt.io/qt-5/i18n-source-translation.html). 
   * Add `tr("....")` to strings to be translated. In case of UTF-8 characters which are not part of the Latin-1 charset, use `trUtf8("...")` instead. 
   * For standard dialog box buttons, use [`QDialogButtonBox`](http://qt-project.org/doc/qt-5.0/qtwidgets/qdialogbuttonbox.html) with the appropriate [`StandardButtons`](http://qt-project.org/doc/qt-5.0/qtwidgets/qdialogbuttonbox.html#StandardButton-enum). This class will use the platform look and feel, and it removes the necessity to introduce translatable string for standard buttons. 
   * Keep translations in mind when constructing phrases: 
