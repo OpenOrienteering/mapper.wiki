@@ -7,7 +7,7 @@ OpenOrienteering Mapper supports localization. This page gives an overview and h
 
 ## ⚠️  Current Notes for Weblate
 
-**Don't edit OpenOrienteering / Qt / French. Qt already has a French translation.**
+**Everything okay.**
 
 ---
 
