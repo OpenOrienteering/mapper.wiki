@@ -1,26 +1,26 @@
 OpenOrienteering Mapper supports localization. This page gives an overview and hints to both translators and programmers. 
 
+ * [Present state](#present-state)
  * [Information for translators](#information-for-translators)
  * [Information for programmers](#information-for-programmers)
 
 ---
 
-## ⚠️  Current Notes for Weblate
+## Present state
+
+### ⚠️  Current Notes
 
 **Everything okay.**
 
----
-
-## Present state
-
 ### Translation issues
 
-Github: [![Open issues with label 'translations'](https://img.shields.io/github/issues/openorienteering/mapper/translations.svg)](https://github.com/OpenOrienteering/mapper/labels/translations)<br/>
 [Weblate: Failing checks](https://hosted.weblate.org/checks/?project=openorienteering)<br/>
 [Weblate: Source strings to check](https://hosted.weblate.org/projects/openorienteering/mapper/source/)<br/>
 [Weblate: Ignored checks](https://hosted.weblate.org/checks/?project=openorienteering&ignored=true)
 
-### Next release (Mapper 0.7.x) and unstable development snapshot
+Github: [![Open issues with label 'translations'](https://img.shields.io/github/issues/openorienteering/mapper/translations.svg)](https://github.com/OpenOrienteering/mapper/labels/translations)<br/>
+
+### Next release (Mapper 0.8.x) and unstable development snapshot
 
 The user interface is translated to the following languages:
 
