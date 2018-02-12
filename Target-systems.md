@@ -95,7 +95,7 @@ Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4     
 [Fedora](#fedora) 25      | 3.6.2  | gcc 6.2.1  | 5.7.0  | 6.1.3a | 4.9.2  | 2.1.0  | OBS
 [Fedora](#fedora) 26      | 3.8.2  | gcc 7.1.1  | 5.7.1  | 6.4    | 4.9.3  | 2.1.3  | OBS
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
-[Fedora](#fedora) Rawhide :fire: | 3.10.1 | gcc 8.0.1  | 5.9.3  | 6.4.2  | 4.9.3  | 2.2.3  | OBS
+[Fedora](#fedora) Rawhide :fire: | 3.10.1 | gcc 8.0.1  | 5.10.0 | 6.4.2  | 4.9.3  | 2.2.3  | OBS
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
 macOS                     | 3.x    | XCode 7.0  | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
 openSUSE Leap 42.2        | 3.5.2  | gcc 5.3.1  | 5.6.1  | (6.4.2) | 4.9.2  | 2.1.0  | OBS
