@@ -108,12 +108,6 @@ FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 | 6.4.2 | 4.9.1 | 2
 FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 
 * :fire: On Fedora Rawhide/gcc 8.0.1, compilation fails for not capturing `this` in some lambdas which don't need it.
-* CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
-* CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```. Solved by patch.
-* Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
-* Qt < 5.4 does not provide ```qUtf8Printable(const QString &)```.
-* Qt < 5.4 does not provide ```QString::splitRef(...)```.
-* Qt < 5.5 does not provide ```qInfo(...)```.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
 * More providers, packages, versions: https://repology.org/
