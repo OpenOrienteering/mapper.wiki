@@ -4,19 +4,24 @@
  * [Packages in Linux distributions](#packages-in-linux-distributions)
  * [Component version matrix](#component-version-matrix)
 
-## Windows and Linux (unstable) packages on OBS
+## Windows and Linux packages on OBS
 
-We provide Mapper releases for Windows and a number of Linux distributions on openSUSE Build Service (OBS). The build [openorienteering-mapper-unstable in home:dg0yt:staging](https://build.opensuse.org/package/show/home:dg0yt:staging/openorienteering-mapper-unstable) is triggered by each push to the mapper repository on GitHub. Successful builds need to be explicitly released to the home:dg0yt project by calling
+We provide the following Mapper packages for Windows and a number of Linux distributions on openSUSE Build Service (OBS):
+- `openorienteering-mapper`: The current stable release.
+- `openorienteering-mapper-master`: Beta-quality preview of the next patch release, build from the `master` branch.
+- `openorienteering-mapper-unstable`: Alpha-quality preview of the next feature release, build from the `dev` branch.
 
-```
-osc release home:dg0yt:staging openorienteering-mapper-unstable
-```
+Builds need to be triggered manually by running the sources services for the OBS package.
+Changes to the packaging, or source code changes which are to be tested explicitly before being released, can be tested in home:dg0yt:staging.
 
-The released downloads are available here:
+The published downloads are available here:
 - Windows: http://download.opensuse.org/repositories/home:/dg0yt/Windows/ <br />
   ![](https://img.shields.io/website-up-down-green-red/http/download.opensuse.org.svg)
-- Linux:   https://software.opensuse.org/download.html?project=home%3Adg0yt&package=openorienteering-mapper-unstable <br />
-  ![](https://img.shields.io/website-up-down-green-red/https/software.opensuse.org.svg)
+- Linux: from software.opensuse.org ![](https://img.shields.io/website-up-down-green-red/https/software.opensuse.org.svg) <br />
+  [openorienteering-mapper](https://software.opensuse.org/download.html?project=home%3Adg0yt&package=openorienteering-mapper) |
+  [openorienteering-mapper-master](https://software.opensuse.org/download.html?project=home%3Adg0yt&package=openorienteering-mapper-master) |
+  [openorienteering-mapper-unstable](https://software.opensuse.org/download.html?project=home%3Adg0yt&package=openorienteering-mapper-unstable)
+  
 
 
 
