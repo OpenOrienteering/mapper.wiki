@@ -79,7 +79,7 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 
 Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-[Android](Android)        | 3.7    | gcc 4.9 :-1: | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
+[Android](Android) >= 4.1 | 3.7    | gcc 4.9 :-1: | 5.6.2¹  | 6.4.2 | 4.9.3² | 2.2.3  | local superbuild
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/aur/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
 [Debian](#debian) testing | ![](https://repology.org/badge/version-only-for-repo/debian_testing/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_testing/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/gdal.svg) | OBS, [Debian](#debian)
@@ -88,18 +88,20 @@ Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4     
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
 [Fedora](#fedora) Rawhide :boom: | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
-macOS                     | 3.x    | XCode 7.0  | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
+macOS                     | 3.x    | XCode 7.0  | 5.6.2¹ |  6.4.2  | 4.9.3²  | 2.2.3  | local superbuild
 openSUSE Leap 42.2        | 3.5.2  | gcc 5.3.1  | 5.6.1  | (6.4.2) | 4.9.2  | 2.1.0  | OBS
 openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/qt5-base.svg)  | (6.4.2) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gdal.svg) | OBS
 [Slackware](#slackware) 14.2 | 3.5.2 | gcc 5.3.0 | Qt 5.7.1 (SBo) | 6.4.2 (SBo) | 4.9.3 (SBo) | 2.2.3 (SBo) | [SlackBuilds.org](#slackware)
 [Ubuntu](#ubuntu) 16.04   | 3.5.1  | gcc 5.4.0, gcc 5.3.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | OBS
 [Ubuntu](#ubuntu) 17.10   | 3.9.1  | gcc 7.2.0  | 5.9.1  | 6.1.3a  | 4.9.3  | 2.2.1  | OBS
-Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | OBS/openSUSE Leap 42.2/superbuild
+Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2¹ | 6.4.2   | 4.9.3² | 2.2.3  | OBS/openSUSE Leap 42.2/superbuild
 FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 | 6.4.2 | 4.9.1 | 2.0.1 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 
 (Badges for Arch Linux, Debian Testing, Fedora Rawhide, openSUSE Tumbleed by https://repology.org)
 
+¹) Planned Qt version for v0.9.0: Qt 5.9.x <br />
+²) Planned PROJ version for v0.9.0: PROJ 5.0.x (if available)
 * :boom: On Fedora Rawhide/gcc 8.0.1, compilation fails for not capturing `this` in some lambdas which don't need it.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
@@ -110,37 +112,29 @@ FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 
 
 Target System | CMake       | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-[Android](Android) < 4.x  | 3.7    | gcc 4.9 :-1: | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
-[Debian](#debian) 8.0     | 3.0.2 :-1: | gcc 4.9.2 :-1: | 5.3.2 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | OBS
-OS X <= 10.7              | 3.x    | XCode 7.0  | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
+[Android](Android) < 4.1 (API level < 16) | 3.7   | gcc 4.9   | 5.6.2 | (6.4.2) | 4.9.3 | 2.2.3  | local superbuild
+[Debian](#debian) 8.0                     | 3.0.2 | gcc 4.9.2 | 5.3.2 | 6.1.3a  | 4.8.0 | 1.10.1 | OBS
+OS X <= 10.7                              | 3.x   | XCode 7.0 | 5.6.2 | (6.4.2) | 4.9.3 | 2.2.3  | local superbuild
 
 * CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
 * CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```. Solved by patch.
-* Superbuild based on Qt 5.6, supporting older versions of Android and macOS (aka OS X)
-  * Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
-  * Qt < 5.4 does not provide ```qUtf8Printable(const QString &)```.
-  * Qt < 5.4 does not provide ```QString::splitRef(...)```.
-  * Qt < 5.5 does not provide ```qInfo(...)```.
+* Android: LTS Qt > 5.6 (i.e. 5.9)  requires at least API level 16.
+* macOS: LTS Qt > 5.6 (i.e. 5.9)  requires at least macOS 10.10.
+* Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
+* Qt < 5.4 does not provide ```qUtf8Printable(const QString &)```.
+* Qt < 5.4 does not provide ```QString::splitRef(...)```.
+* Qt < 5.5 does not provide ```qInfo(...)```.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
-
-
-### 0.7.0 release
-
-Target System | CMake       | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
---------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-Android       | 3.7    | gcc 4.9 :-1: | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
-macOS         | 3.x    | XCode 7.0    | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | local superbuild
-Windows       | 3.7.1  | gcc 5.3.1    | 5.6.2  | 6.1.3a | 4.9.3  | 2.1.2  | OBS/openSUSE Leap 42.2/superbuild
 
 
 ### Limited to 0.6.x releases
 
 Target System | CMake       | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-Linux Mint 17.x (= Ubuntu 14.04) :-1: | 2.8.12 :-1: | gcc 4.8.2 :-1: | 5.2.1 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | no build
-openSUSE 13.2 :-1: | 3.0.2 :-1: | gcc 4.8.3 :-1: | 5.3.2 :-1: | 6.1.3a | 4.8.0  | -.-.-  | OBS
-Ubuntu 14.04 :-1: | 2.8.12 :-1: | gcc 4.8.2 :-1: | 5.2.1 :-1: | 6.1.3a | 4.8.0  | 1.10.1 :-1: | OBS
+Linux Mint 17.x (= Ubuntu 14.04) | 2.8.12 | gcc 4.8.2 | 5.2.1 | 6.1.3a   | 4.8.0       | 1.10.1      | no build
+openSUSE 13.2 | 3.0.2       | gcc 4.8.3   | 5.3.2       | 6.1.3a         | 4.8.0       | -.-.-       | OBS
+Ubuntu 14.04  | 2.8.12      | gcc 4.8.2   | 5.2.1       | 6.1.3a         | 4.8.0       | 1.10.1      | OBS
 
 * gcc < 4.9 does not provide C++14 ```std::make_unique```.
 * gcc 4.8 strictly implements a "bug in the standard" which forces the creation of temporaries when using uniform initialization in member initialization and thus leading to crashes when accessing these temporaries later (cf. http://stackoverflow.com/questions/25561387/spurious-warning-about-binding-temporary-to-reference-member-in-constructor), observed for [ReplaceSymbolSetOperation constructor](https://github.com/OpenOrienteering/mapper/blob/master/src/gui/symbols/replace_symbol_set_dialog.cpp#L51).
@@ -153,5 +147,3 @@ Ubuntu 14.04 :-1: | 2.8.12 :-1: | gcc 4.8.2 :-1: | 5.2.1 :-1: | 6.1.3a | 4.8.0  
 * CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
 * CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```.
 * The Android APKs are built with qmake in Qt Creator, but CMake is used to build dependencies.
-
-
