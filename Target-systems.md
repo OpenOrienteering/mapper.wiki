@@ -70,36 +70,22 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 
 ## Component Version Matrix
 
-### Next Linux distribution releases
-
-Component | Versions
-----------|---------
-CMake | [![Arch package](https://repology.org/badge/version-for-repo/arch/cmake.svg) ![debian_testing](https://repology.org/badge/version-for-repo/debian_testing/cmake.svg) ![fedora_rawhide](https://repology.org/badge/version-for-repo/fedora_rawhide/cmake.svg) ![opensuse_tumbleweed](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/cmake.svg)](https://repology.org/metapackage/cmake)
-gcc | [![Arch package](https://repology.org/badge/version-for-repo/arch/gcc.svg) ![debian_testing](https://repology.org/badge/version-for-repo/debian_testing/gcc.svg) ![fedora_rawhide](https://repology.org/badge/version-for-repo/fedora_rawhide/gcc.svg) ![opensuse_tumbleweed](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/gcc.svg)](https://repology.org/metapackage/gcc)
-GDAL | [![Arch package](https://repology.org/badge/version-for-repo/arch/gdal.svg) ![debian_testing](https://repology.org/badge/version-for-repo/debian_testing/gdal.svg) ![fedora_rawhide](https://repology.org/badge/version-for-repo/fedora_rawhide/gdal.svg) ![opensuse_tumbleweed](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/gdal.svg)](https://repology.org/metapackage/gdal)
-polyclipping | [![](https://repology.org/badge/version-for-repo/aur/polyclipping.svg) ![debian_testing](https://repology.org/badge/version-for-repo/debian_testing/polyclipping.svg) ![fedora_rawhide](https://repology.org/badge/version-for-repo/fedora_rawhide/polyclipping.svg) ![](https://img.shields.io/badge/openSUSE_Tumbleed_package-n.a.-red.svg)](https://repology.org/metapackage/polyclipping)
-PROJ.4 | [![Arch package](https://repology.org/badge/version-for-repo/arch/proj.svg) ![debian_testing](https://repology.org/badge/version-for-repo/debian_testing/proj.svg) ![fedora_rawhide](https://repology.org/badge/version-for-repo/fedora_rawhide/proj.svg) ![opensuse_tumbleweed](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/proj.svg)](https://repology.org/metapackage/proj)
-Qt | [![Arch package](https://repology.org/badge/version-for-repo/arch/qt5-base.svg) ![debian_testing](https://repology.org/badge/version-for-repo/debian_testing/qt5-base.svg) ![fedora_rawhide](https://repology.org/badge/version-for-repo/fedora_rawhide/qt5-base.svg) ![opensuse_tumbleweed](https://repology.org/badge/version-for-repo/opensuse_tumbleweed/qt5-base.svg)](https://repology.org/metapackage/qt5-base)
-
-Source: https://repology.org
-
-
-### Unstable builds
+### Unstable builds, v0.9
 
 Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 [Android](Android)        | 3.7    | gcc 4.9 :-1: | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
-[Arch Linux](#arch-linux) | 3.10.2  | gcc 7.3.0  | 5.10.0  | 6.4.2 | 4.9.3  | 2.2.3  | OBS, [AUR](#arch-linux)
+[Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/aur/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS, [Debian](#debian)
-[Debian](#debian) testing | 3.9.5  | gcc 7.2.0  | 5.9.2  | 6.4.2 | 4.9.3  | 2.2.2  | OBS, [Debian](#debian)
+[Debian](#debian) testing | ![](https://repology.org/badge/version-only-for-repo/debian_testing/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_testing/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/gdal.svg) | OBS, [Debian](#debian)
 [Fedora](#fedora) 25      | 3.6.2  | gcc 6.2.1  | 5.7.0  | 6.1.3a | 4.9.2  | 2.1.0  | OBS
 [Fedora](#fedora) 26      | 3.8.2  | gcc 7.1.1  | 5.7.1  | 6.4    | 4.9.3  | 2.1.3  | OBS
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
-[Fedora](#fedora) Rawhide :fire: | 3.10.1 | gcc 8.0.1  | 5.10.0 | 6.4.2  | 4.9.3  | 2.2.3  | OBS
+[Fedora](#fedora) Rawhide :boom: | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
 macOS                     | 3.x    | XCode 7.0  | 5.6.2  | (6.4.2) | 4.9.3  | 2.2.3  | local superbuild
 openSUSE Leap 42.2        | 3.5.2  | gcc 5.3.1  | 5.6.1  | (6.4.2) | 4.9.2  | 2.1.0  | OBS
-openSUSE Tumbleweed       | 3.10.2 | gcc 7.3.0  | 5.10.0 | (6.4.2) | 4.9.3  | 2.2.3  | OBS
+openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/qt5-base.svg)  | (6.4.2) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gdal.svg) | OBS
 [Slackware](#slackware) 14.2 | 3.5.2 | gcc 5.3.0 | Qt 5.7.1 (SBo) | 6.4.2 (SBo) | 4.9.3 (SBo) | 2.2.3 (SBo) | [SlackBuilds.org](#slackware)
 [Ubuntu](#ubuntu) 16.04   | 3.5.1  | gcc 5.4.0, gcc 5.3.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | OBS
 [Ubuntu](#ubuntu) 17.10   | 3.9.1  | gcc 7.2.0  | 5.9.1  | 6.1.3a  | 4.9.3  | 2.2.1  | OBS
@@ -107,7 +93,9 @@ Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2  | (6.4.2) | 4.9.3  | 2.
 FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 | 6.4.2 | 4.9.1 | 2.0.1 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 
-* :fire: On Fedora Rawhide/gcc 8.0.1, compilation fails for not capturing `this` in some lambdas which don't need it.
+(Badges for Arch Linux, Debian Testing, Fedora Rawhide, openSUSE Tumbleed by https://repology.org)
+
+* :boom: On Fedora Rawhide/gcc 8.0.1, compilation fails for not capturing `this` in some lambdas which don't need it.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
 * More providers, packages, versions: https://repology.org/
