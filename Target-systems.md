@@ -94,6 +94,7 @@ openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo
 [Slackware](#slackware) 14.2 | 3.5.2 | gcc 5.3.0 | Qt 5.7.1 (SBo) | 6.4.2 (SBo) | 4.9.3 (SBo) | 2.2.3 (SBo) | [SlackBuilds.org](#slackware)
 [Ubuntu](#ubuntu) 16.04   | 3.5.1  | gcc 5.4.0, gcc 5.3.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | OBS
 [Ubuntu](#ubuntu) 17.10   | 3.9.1  | gcc 7.2.0  | 5.9.1  | 6.1.3a  | 4.9.3  | 2.2.1  | OBS
+[Ubuntu](#ubuntu) 18.04   | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/gdal.svg) | :exclamation: no build
 Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2¹ | 6.4.2   | 4.9.3² | 2.2.3  | OBS/openSUSE Leap 42.2/superbuild
 FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 | 6.4.2 | 4.9.1 | 2.0.1 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
