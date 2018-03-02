@@ -100,9 +100,9 @@ FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 
 
 (Badges for Arch Linux, Debian Testing, Fedora Rawhide, openSUSE Tumbleed by https://repology.org)
 
-¹) [OpenOrienteering Superbuild](https://github.com/OpenOrienteering/superbuild)
-   * Planned Qt version for v0.9.0: Qt 5.9.x <br />
-   * Planned PROJ version for v0.9.0: PROJ 5.0.x (if available)
+¹) [OpenOrienteering Superbuild](https://github.com/OpenOrienteering/superbuild) <br />
+... Planned Qt version for v0.9.0: Qt 5.9.x <br />
+... Planned PROJ version for v0.9.0: PROJ 5.0.x (if available)
 
 ²) There is no openSUSE package for polyclipping so it is build from source with Mapper.
 
