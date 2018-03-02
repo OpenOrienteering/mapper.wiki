@@ -75,7 +75,7 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 
 ### Unstable builds, v0.9
 
-Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4      |  GDAL       | Remark
+Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 [Android](Android) >= 4.1 | 3.7    | gcc 4.9 :-1: | 5.6.2¹  | 6.4.2¹ | 4.9.3¹ | 2.2.3¹ | local superbuild
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/aur/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
@@ -85,6 +85,7 @@ Target System | CMake | C++         | Qt          | Poly- clipping | Proj.4     
 [Fedora](#fedora) 26      | 3.8.2  | gcc 7.1.1  | 5.7.1  | 6.4    | 4.9.3  | 2.1.3  | OBS
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
 [Fedora](#fedora) Rawhide :boom: | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
+FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
 macOS                     | 3.x    | XCode 7.0  | 5.6.2¹ |  6.4.2¹ | 4.9.3¹  | 2.2.3¹ | local superbuild
 openSUSE Leap 42.2        | 3.5.2  | gcc 5.3.1  | 5.6.1  |  6.4.2² | 4.9.2  | 2.1.0  | OBS
@@ -95,14 +96,12 @@ openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo
 [Ubuntu](#ubuntu) 17.10   | 3.9.1  | gcc 7.2.0  | 5.9.1  | 6.1.3a  | 4.9.3  | 2.2.1  | OBS
 [Ubuntu](#ubuntu) Next (18.04) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/gdal.svg) | OBS
 Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2¹ | 6.4.2¹  | 4.9.3¹ | 2.2.3¹ | OBS/openSUSE Leap 42.2/superbuild
-FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 :-1: | 6.4.2 | 4.9.1 | 2.0.1 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
-FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 
 (Badges for Arch Linux, Debian Testing, Fedora Rawhide, openSUSE Tumbleed by https://repology.org)
 
 ¹) [OpenOrienteering Superbuild](https://github.com/OpenOrienteering/superbuild) <br />
 ... Planned Qt version for v0.9.0: Qt 5.9.x <br />
-... Planned PROJ version for v0.9.0: PROJ 5.0.x (if available)
+... Planned PROJ version for v0.9.0: PROJ 5.0.x
 
 ²) There is no openSUSE package for polyclipping so it is build from source with Mapper.
 
@@ -118,6 +117,7 @@ Target System | CMake       | C++         | Qt          | Poly- clipping | Proj.
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 [Android](Android) < 4.1 (API level < 16) | 3.7   | gcc 4.9   | 5.6.2 | (6.4.2) | 4.9.3 | 2.2.3  | local superbuild
 [Debian](#debian) 8.0                     | 3.0.2 | gcc 4.9.2 | 5.3.2 | 6.1.3a  | 4.8.0 | 1.10.1 | OBS
+FreeBSD 10.3              | 3.4.1 | clang 3.4.1 :-1: | 5.4.1 :-1: | 6.4.2 | 4.9.1 | 2.0.1 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 OS X <= 10.7                              | 3.x   | XCode 7.0 | 5.6.2 | (6.4.2) | 4.9.3 | 2.2.3  | local superbuild
 
 * CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
