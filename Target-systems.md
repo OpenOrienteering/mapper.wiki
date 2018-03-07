@@ -47,7 +47,7 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 ### Debian
 
 - [Debian Packages](https://www.debian.org/distrib/packages)
-  :exclamation: As of March 2018, the official debian packages are outdated, fail to build from source, and are scheduled for removal. This is despite our efforts to quickly address downstream issues.
+  :exclamation: As of March 2018, the official Debian packages are outdated, fail to build from source, and are scheduled for removal. This is despite our efforts to quickly address downstream issues.
   - [Mapper in Debian Package Tracker](https://tracker.debian.org/pkg/openorienteering-mapper)
   - [Mapper screenshots page](https://screenshots.debian.net/package/openorienteering-mapper)
   - [Lintian report](https://lintian.debian.org/full/gaudenz@debian.org.html#openorienteering-mapper)
@@ -64,6 +64,7 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 ### Ubuntu
 
 - [Ubuntu Packages](http://packages.ubuntu.com/)
+  :exclamation: As of March 2018, the official Ubuntu packages are outdated.
   - [Mapper in Launchpad](https://launchpad.net/ubuntu/+source/openorienteering-mapper)
   - [Mapper screenshots page](https://screenshots.debian.net/package/openorienteering-mapper)
 
@@ -86,7 +87,7 @@ Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ 
 [Fedora](#fedora) 25      | 3.6.2  | gcc 6.2.1  | 5.7.0  | 6.1.3a | 4.9.2  | 2.1.0  | OBS
 [Fedora](#fedora) 26      | 3.8.2  | gcc 7.1.1  | 5.7.1  | 6.4    | 4.9.3  | 2.1.3  | OBS
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
-[Fedora](#fedora) Rawhide :boom: | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
+[Fedora](#fedora) Rawhide | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 FreeBSD 11.1              | 3.9.3 | clang 4.0.0 | 5.7.1 | 6.4.2 | 4.9.3 | 2.2.2 | [Port](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=214758)
 Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
 macOS                     | 3.x    | XCode 7.0  | 5.6.2¹ |  6.4.2¹ | 4.9.3¹  | 2.2.3¹ | local superbuild
@@ -107,7 +108,6 @@ Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2¹ | 6.4.2¹  | 4.9.3¹ |
 
 ²) There is no openSUSE package for polyclipping so it is build from source with Mapper.
 
-* :boom: On Fedora Rawhide/gcc 8.0.1, compilation fails for not capturing `this` in some lambdas which don't need it.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
 * More providers, packages, versions: https://repology.org/
