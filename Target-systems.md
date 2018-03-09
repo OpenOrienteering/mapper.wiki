@@ -75,10 +75,18 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 
 ## Component Version Matrix
 
+### Roadmap, v1.0
+
+Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
+--------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
+minimum       | 3.2         | full C++14  | 5.6         | 6.4.2          | 4.9         | 2           |
+Superbuild    | 3.x         | full C++14  | 5.9 or 5.12 | >= 6.4.2       | 5.x         | 2.x         | est.
+
 ### Unstable builds, v0.9
 
 Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
+minimum       | 3.2         | gcc 4.9     | 5.5         | 6.4.2          | 4.9         | 1.11        | 
 [Android](Android) >= 4.1 | 3.7    | gcc 4.9 :-1: | 5.6.2¹  | 6.4.2¹ | 4.9.3¹ | 2.2.3¹ | local superbuild
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/aur/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
