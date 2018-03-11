@@ -52,7 +52,7 @@ Source: https://repology.org/metapackage/openorienteering-mapper
   - [Mapper screenshots page](https://screenshots.debian.net/package/openorienteering-mapper)
   - [Lintian report](https://lintian.debian.org/full/gaudenz@debian.org.html#openorienteering-mapper)
   - [Popularity (popcon)](https://qa.debian.org/popcon.php?package=openorienteering-mapper)
-
+- [Updating debian copyright file with cme](https://github.com/dod38fr/config-model/wiki/Updating-debian-copyright-file-with-cme)
 
 ### Fedora
 
