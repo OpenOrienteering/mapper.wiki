@@ -8,7 +8,7 @@ These are statistics from Github Releases only, and excluding prereleases. There
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0.1/OpenOrienteering-Mapper-0.7.0.1-Android-x86.apk.svg)
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0/OpenOrienteering-Mapper-0.7.0-macOS.dmg.svg)
 
-# Mapper 0.7
+# Mapper 0.6
 
 ## v0.6.8
 
