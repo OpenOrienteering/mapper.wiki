@@ -30,11 +30,3 @@ These are statistics from Github Releases only. There are no download statistics
 ---
 
 [[Download counts, past releases]]
-
----
-
-Popularity on Debian (popcon):
-
-![openorienteering-mapper popcon graph](https://qa.debian.org/cgi-bin/popcon-png?packages=openorienteering-mapper&show_installed=on&want_legend=on&want_ticks=on&date_fmt=%25Y-%25m&beenhere=1)
-
-
