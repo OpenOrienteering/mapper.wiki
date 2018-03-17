@@ -122,6 +122,13 @@ The proper implementage and usage of `constexpr`, `noexcept` and move semantics 
 
 ## Auxiliary guidelines
 
+### Common C++ guidelines
+
+The following guidelines provide excellent advice, although not points apply to Mapper:
+* [**C++ Core Guidelines**](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
+* [Qt Coding Conventions](https://wiki.qt.io/Coding_Conventions)
+* [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)
+
 ### Containers
 
 * Keep in mind that at least the Android port may run under low memory conditions.
