@@ -141,3 +141,7 @@ The following guidelines provide excellent advice, although not points apply to 
 
 Please make sure to use `tr()` on all strings which need to be translated. See [[Translation|Translation#information-for-programmers]] for more information.
 
+### CMake guidelines
+
+[Effective Modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
+
