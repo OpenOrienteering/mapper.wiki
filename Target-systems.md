@@ -47,7 +47,6 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 ### Debian
 
 - [Debian Packages](https://www.debian.org/distrib/packages)
-  :exclamation: As of March 2018, the official Debian packages are outdated, fail to build from source, and are scheduled for removal. This is despite our efforts to quickly address downstream issues.
   - [Mapper in Debian Package Tracker](https://tracker.debian.org/pkg/openorienteering-mapper)
   - [Mapper screenshots page](https://screenshots.debian.net/package/openorienteering-mapper)
   - [Lintian report](https://lintian.debian.org/full/gaudenz@debian.org.html#openorienteering-mapper)
