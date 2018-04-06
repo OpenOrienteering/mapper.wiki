@@ -63,7 +63,6 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 ### Ubuntu
 
 - [Ubuntu Packages](http://packages.ubuntu.com/)
-  :exclamation: As of March 2018, the official Ubuntu packages are outdated.
   - [Mapper in Launchpad](https://launchpad.net/ubuntu/+source/openorienteering-mapper)
   - [Mapper screenshots page](https://screenshots.debian.net/package/openorienteering-mapper)
 
