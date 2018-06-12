@@ -5,7 +5,7 @@ This is a list of coding conventions used by the OpenOrienteering Mapper project
 ### File names
 
 Use lowercase with words separated by underscores, for example `some_project_file.cpp`.
-Use `.h` for headers, `.cpp` for implemenation.
+Use `.h` for headers, `.cpp` for implementation.
 
 
 ### Includes
@@ -15,7 +15,7 @@ Includes are separated into up to four blocks:
 1. For `.cpp` files, the include for the respective header. Just the filename, no path.
 2. Includes for standard library headers. Prefer C++ includes over C ones.
 3. Includes of third party headers (Qt etc.).
-4. Includes of other headers in this project. Specifiy the path relative to the `src` directory, even if the files is in the same directory.
+4. Includes of other headers in this project. Specify the path relative to the `src` directory, even if the file is in the same directory.
 
 Inside the blocks, use alphabetic order. (Qt Creator can sort selected lines, shortcut <kbd>Alt+Shift+S</kbd>.) However, it is preferred to put Qt headers for global definitions (`<Qt>`, `<QtGlobal>` etc.) before Qt headers for particular types (`<QLabel>` etc.).
 
@@ -44,7 +44,7 @@ Use tabs with a width of 4.
 
 * Variable names are lowercase and words are separated with underscores:
   `num_objects`
-* Class names are in camel case and start with an *uppercase* letter:
+* Class, struct, enum and enum member names are in camel case and start with an *uppercase* letter:
   `PointSymbol`
 * Method names are in camel case and start with a *lowercase* letter:
   `PointSymbol::setName(const QString& name)`
@@ -100,6 +100,10 @@ Provide and use `const` implementations of methods where possible. Similar for `
 
 ## Modern C++
 
+### `new` / `delete`
+
+Forget about old-school resource management with `delete`-laden destructors and use the [modern approach](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#S-resource).
+
 ### Pointers
 
 Unless interfacing with Qt (QObject ownership), consider using `std::unique_ptr`/`std::make_unique`.
@@ -124,7 +128,7 @@ The proper implementage and usage of `constexpr`, `noexcept` and move semantics 
 
 ### Common C++ guidelines
 
-The following guidelines provide excellent advice, although not points apply to Mapper:
+The following guidelines provide excellent advice, although not all points apply to Mapper:
 * [**C++ Core Guidelines**](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
 * [Qt Coding Conventions](https://wiki.qt.io/Coding_Conventions)
 * [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)
@@ -132,7 +136,7 @@ The following guidelines provide excellent advice, although not points apply to 
 ### Containers
 
 * Keep in mind that at least the Android port may run under low memory conditions.
-* Prefer (carefully chosen) standard library containers over Qt containes.
+* Prefer (carefully chosen) standard library containers over Qt containers.
   * Prefer `std::vector` over QHash and friends for small structures (hint: strong locality, low memory fragmentation).
   * However, when interfacing with Qt, there is no need to enforce additional conversions.
 * Beware the expensive detaching of implicitly shared Qt containers on some operations, e.g. in range-for loop.
