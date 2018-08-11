@@ -5,6 +5,17 @@ These are statistics from Github Releases only. There are no download statistics
 
 # Mapper 0.8
 
+## [v0.8.2](https://github.com/OpenOrienteering/mapper/releases/tag/v0.8.2)
+
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Android-armeabi-v7a.apk.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Android-x86.apk.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2.2/OpenOrienteering-Mapper-0.8.2.2-macOS.dmg.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Windows-x64.exe.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Windows-x64.zip.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Windows-x86.exe.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Windows-x86.zip.svg)
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.8.2/OpenOrienteering-Mapper-0.8.2-Manual.pdf.svg)
+
 ## [v0.8.1](https://github.com/OpenOrienteering/mapper/releases/tag/v0.8.1)
 
 (including [v0.8.1.2](https://github.com/OpenOrienteering/mapper/releases/tag/v0.8.1.2) for macOS)
