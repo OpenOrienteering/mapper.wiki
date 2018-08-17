@@ -3,6 +3,14 @@
 
 These are statistics from Github Releases only. There are no download statistics from OBS (Linux packages, and alternative Windows download).
 
+
+# Mapper 0.9
+
+## [v0.9-git-566fa81 (Preview Snapshot for macOS)](https://github.com/OpenOrienteering/mapper/releases/tag/v0.9-git-566fa81)
+
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.9-git-566fa81/OpenOrienteering-Mapper-unstable-0.9-git-566fa81-macOS.dmg.svg)
+
+
 # Mapper 0.8
 
 ## [v0.8.2](https://github.com/OpenOrienteering/mapper/releases/tag/v0.8.2)
