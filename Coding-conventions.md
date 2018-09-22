@@ -149,3 +149,18 @@ Please make sure to use `tr()` on all strings which need to be translated. See [
 
 [Effective Modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
 
+### Git guidelines
+
+#### How to Write a Git Commit Message
+
+> The seven rules of a great Git commit message:
+>
+> 1. Separate subject from body with a blank line
+> 2. Limit the subject line to 50 characters
+> 3. Capitalize the subject line
+> 4. Do not end the subject line with a period
+> 5. Use the imperative mood in the subject line
+> 6. Wrap the body at 72 characters
+> 7. Use the body to explain *what* and *why* vs. how
+
+Read more at https://chris.beams.io/posts/git-commit/
