@@ -153,8 +153,8 @@ Please make sure to use `tr()` on all strings which need to be translated. See [
 
 #### How to Write a Git Commit Message
 
-> The seven rules of a great Git commit message:
->
+In the OpenOrienteering project, it is convention to start the subject line with the name of the unit (class, file, directory) which is the (only or main) subject of changes, followed by colon. For the remainder, please note "the seven rules of a great Git commit message":
+
 > 1. Separate subject from body with a blank line
 > 2. Limit the subject line to 50 characters
 > 3. Capitalize the subject line
@@ -163,4 +163,4 @@ Please make sure to use `tr()` on all strings which need to be translated. See [
 > 6. Wrap the body at 72 characters
 > 7. Use the body to explain *what* and *why* vs. how
 
-Read more at https://chris.beams.io/posts/git-commit/
+Read more at https://chris.beams.io/posts/git-commit/.
