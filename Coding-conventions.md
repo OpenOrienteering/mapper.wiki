@@ -147,7 +147,8 @@ Please make sure to use `tr()` on all strings which need to be translated. See [
 
 ### CMake guidelines
 
-[Effective Modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
+ * [Effective Modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
+ * [Difference between PRIVATE and PUBLIC with target_link_libraries](https://cmake.org/pipermail/cmake/2016-May/063400.html)
 
 ### Git guidelines
 
