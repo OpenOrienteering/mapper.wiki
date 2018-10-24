@@ -6,6 +6,10 @@ These are statistics from Github Releases only. There are no download statistics
 
 # Mapper 0.9
 
+## [v0.9-git-6e288c3 (Preview Snapshot for macOS)](https://github.com/OpenOrienteering/mapper/releases/tag/v0.9-git-6e288c3)
+
+- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.9-git-6e288c3/OpenOrienteering-Mapper-unstable-0.9-git-6e288c3-macOS.dmg.svg)
+
 ## [v0.9-git-566fa81 (Preview Snapshot for macOS)](https://github.com/OpenOrienteering/mapper/releases/tag/v0.9-git-566fa81)
 
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.9-git-566fa81/OpenOrienteering-Mapper-unstable-0.9-git-566fa81-macOS.dmg.svg)
