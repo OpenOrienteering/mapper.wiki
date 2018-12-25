@@ -84,33 +84,35 @@ Superbuild    | 3.x         | full C++14  | 5.9 or 5.12 | >= 6.4.2       | 5.x  
 
 Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-minimum       | 3.2         | gcc 4.9     | 5.5         | 6.4.2          | 4.9         | 1.11        | 
-[Android](Android) >= 4.1 | 3.7    | gcc 4.9 :-1: | 5.6.2¹  | 6.4.2¹ | 4.9.3¹ | 2.2.3¹ | local superbuild
+minimum       | 3.2         | gcc 4.9     | 5.5         | 6.4.2          | 4.9         | 2.0.0       | 
+[Android](Android) >= 4.1 | 3.7    | gcc 4.9¹ :-1: | 5.6.2¹  | 6.4.2¹ | 4.9.3¹ | 2.2.3¹ | local superbuild
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
 [Debian](#debian) testing | ![](https://repology.org/badge/version-only-for-repo/debian_testing/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_testing/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/gdal.svg) | OBS
 [Debian](#debian) unstable | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_unstable/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/gdal.svg) | no build
 [Fedora](#fedora) 27      | 3.9.3  | gcc 7.2.1  | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | OBS
 [Fedora](#fedora) 28      | 3.11.0 | gcc 8.0.1  | 5.10.1 | 6.4.2  | 4.9.3  | 2.2.4  | OBS
+[Fedora](#fedora) 29 | ![](https://repology.org/badge/version-only-for-repo/fedora_29/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_29/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_29/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_29/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_29/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_29/gdal.svg) | OBS
+[Fedora](#fedora) Rawhide | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 [Fedora](#fedora) Rawhide | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 FreeBSD 12.0              | ![](https://repology.org/badge/version-only-for-repo/freebsd/cmake.svg) | clang ![](https://repology.org/badge/version-only-for-repo/freebsd/clang.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/qt5-core.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/gdal.svg) | [Port](https://github.com/freebsd/freebsd-ports/tree/master/graphics/openorienteering-mapper)
-Linux Mint 18.x (= Ubuntu 16.04) | 3.2.2  | gcc 5.2.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | no build
 macOS                     | 3.x    | XCode 7.0  | 5.6.2¹ |  6.4.2¹ | 4.9.3¹  | 2.2.3¹ | local superbuild
 openSUSE Leap 42.3        | 3.5.2  | gcc 5.3.1  | 5.6.2  |  6.4.2² | 4.9.2  | 2.1.3  | OBS
 openSUSE Leap 15.0        | 3.10.2 | gcc 7.3.1  | 5.9.4  |  6.4.2² | 4.9.3  | 2.2.4  | OBS
-openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/qt5-base.svg)  |  6.4.2² | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gdal.svg) | OBS
+openSUSE Leap 15.1        | 3.10.2 | gcc 7.4.0  | 5.9.7  |  6.4.2² | 4.9.3  | ?  | OBS
+openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/cmake.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/qt5-base.svg)  |  6.4.2² | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gdal.svg) | OBS
 [Slackware](#slackware) 14.2 | ![](https://repology.org/badge/version-only-for-repo/slackware_14_2/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/slackware_14_2/gcc.svg) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/qt5.svg) (SBo) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/polyclipping.svg) (SBo) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/proj.svg) (SBo) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/gdal.svg) (SBo) | [SlackBuilds.org](#slackware)
-[Ubuntu](#ubuntu) 16.04   | ![](https://repology.org/badge/version-only-for-repo/ubuntu_16_04/cmake.svg)  | gcc 5.4.0, gcc 5.3.1  | 5.5.1 :-1: | 6.1.3a | 4.9.2  | 1.11.3 :-1: | OBS
-[Ubuntu](#ubuntu) 17.10   | ![](https://repology.org/badge/version-only-for-repo/ubuntu_17_10/cmake.svg)  | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_17_10/gcc.svg) | 5.9.1  | 6.1.3a  | 4.9.3  | 2.2.1  | OBS
-[Ubuntu](#ubuntu) 18.04   | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_04/gcc.svg) | 5.9.5  | 6.4.2   | 4.9.3  | 2.2.3  | OBS
-[Ubuntu](#ubuntu) Next (18.10) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_10/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_10/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_10/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_10/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_10/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_18_10/gdal.svg) | OBS
+[Ubuntu](#ubuntu) Bionic (18.04LTS)   | 3.10.2 | gcc 8.2.0 | 5.9.5  | 6.4.2   | 4.9.3  | 2.2.3  | OBS
+[Ubuntu](#ubuntu) Cosmic (18.10)   | 3.12.1 | gcc 8.2.0 | 5.11.1  | 6.4.2   | 5.1.0  | 2.3.2  | OBS
+[Ubuntu](#ubuntu) Next (19.04) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/qt5-base.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/gdal.svg) | OBS
 Windows                   | 3.7.1  | gcc 5.3.1  | 5.6.2¹ | 6.4.2¹  | 4.9.3¹ | 2.2.3¹ | OBS/openSUSE Leap 42.2/superbuild
 
 (Badges for Arch Linux, Debian Testing, Fedora Rawhide, openSUSE Tumbleed by https://repology.org)
 
 ¹) [OpenOrienteering Superbuild](https://github.com/OpenOrienteering/superbuild) <br />
-... Planned Qt version for v0.9.0: Qt 5.9.x <br />
+... Planned Qt version for v0.9.0: Qt 5.12.x <br />
 ... Planned PROJ version for v0.9.0: PROJ 5.0.x
+... Planned Android NDK for v0.9.0: r18b (with clang instead of gcc)
 
 ²) There is no openSUSE package for polyclipping so it is build from source with Mapper.
 
@@ -125,7 +127,9 @@ Target System | CMake       | C++         | Qt          | Poly- clipping | Proj.
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 [Android](Android) < 4.1 (API level < 16) | 3.7   | gcc 4.9   | 5.6.2 | (6.4.2) | 4.9.3 | 2.2.3  | local superbuild
 [Debian](#debian) 8.0                     | 3.0.2 | gcc 4.9.2 | 5.3.2 | 6.1.3a  | 4.8.0 | 1.10.1 | OBS
+Linux Mint 18.x (= Ubuntu 16.04)          | 3.2.2 | gcc 5.2.1 | 5.5.1 | 6.1.3a  | 4.9.2 | 1.11.3 | no build
 OS X <= 10.7                              | 3.x   | XCode 7.0 | 5.6.2 | (6.4.2) | 4.9.3 | 2.2.3  | local superbuild
+[Ubuntu](#ubuntu) 16.04      | 3.5.1  | gcc 5.4.0, gcc 5.3.1  | 5.5.1 | 6.1.3a  | 4.9.2 | 1.11.3 | OBS
 
 * CMake < 3.1 does not support ```CMAKE_CXX_STANDARD```.
 * CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```. Solved by patch.
@@ -137,6 +141,7 @@ OS X <= 10.7                              | 3.x   | XCode 7.0 | 5.6.2 | (6.4.2) 
 * Qt < 5.5 does not provide ```qInfo(...)```.
 * gcc < 5.0 has incomplete support for C++14.
 * gcc 4.9 for Android has incomplete headers (e.g. std::round).
+* GDAL < 2 lacks relevant interfaces. (However, building without GDAL would be possible.)
 
 
 ### Limited to 0.6.x releases
