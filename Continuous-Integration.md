@@ -2,13 +2,21 @@ The OpenOrienteering Mapper and Superbuild Github repositories use continuous in
 
 https://dev.azure.com/OpenOrienteering/Mapper
 
-Builds are triggered automatically for commits to `dev` (and later `master`) and for pull requests. Pull requests build results are reported back to Github as "Check" results.
+Builds are triggered automatically for commits to regular branches and for pull requests. Pull requests build results are reported back to Github as "Check" results.
 
 "Collaborators" may trigger builds for pull requests manually from comments with the following command:
 
 ~~~
 /AzurePipelines run
 ~~~
+
+## CI Configurations
+
+- macOS: Xcode 10.1 Debug, with tests
+- Linux clazy 1.5 Release, with tests
+- Linux Coverage g++-5, with tests and coverage analysis
+- Android armv7 Release, no tests, not signed, cross build on macOS
+- MinGW x64 Windows Release build, no tests, not signed, cross build on Linux
 
 ## CI Implementation Notes
 
