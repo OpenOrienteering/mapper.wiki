@@ -111,7 +111,7 @@ Unless interfacing with Qt (QObject ownership), consider using `std::unique_ptr`
 
 ### Almost always auto (AAA)
 
-Use of `auto` for local variables is encouraged.
+Use of `auto` for local variables is encouraged. Watch out for the [difference between `auto` and `auto*`](https://github.com/OpenOrienteering/mapper/pull/1211#discussion_r268080823) when using pointer variable.
 
 
 ### Lambdas
