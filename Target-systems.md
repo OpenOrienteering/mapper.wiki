@@ -58,6 +58,7 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 - [Fedora RPM Guide](https://docs.fedoraproject.org/en-US/Fedora_Draft_Documentation/0.1/html/RPM_Guide/)
 - [Fedora buildsystem (Koji)](http://koji.fedoraproject.org/koji/index)
 - [Fedora packages](https://apps.fedoraproject.org/packages/)
+- [Fedora RPM build flags](https://src.fedoraproject.org/rpms/redhat-rpm-config/blob/master/f/buildflags.md)
 
 
 ### Ubuntu
@@ -77,14 +78,14 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 
 Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-minimum       | 3.2         | full C++14  | 5.6         | 6.4.2          | 4.9         | 2           |
-Superbuild    | 3.x         | full C++14  | 5.12        | >= 6.4.2       | 5.x         | 2.x         | est.
+minimum       | 3.3         | full C++14  | 5.6         | 6.4.2          | 4.9         | 2           |
+Superbuild    | 3.x         | full C++14  | 5.12        | >= 6.4.2       | 6.x         | 2.x         | est.
 
 ### Unstable builds, v0.9
 
 Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-minimum       | 3.2         | gcc 4.9     | 5.5         | 6.4.2          | 4.9         | 2.0.0       | 
+minimum       | 3.3         | full C++14  | 5.5         | 6.4.2          | 4.9         | 2.0.0       | 
 [Android](Android) >= 4.1 | 3.7    | gcc 4.9¹ :-1: | 5.6.2¹  | 6.4.2¹ | 4.9.3¹ | 2.2.3¹ | local superbuild
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt5.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
@@ -112,7 +113,7 @@ Windows superbuild MinGW | 3.7.1  | gcc 5.3.1  | 5.6.2¹ | 6.4.2¹  | 4.9.3¹ | 
 
 ¹) [OpenOrienteering Superbuild](https://github.com/OpenOrienteering/superbuild) <br />
 ... Planned Qt version for v0.9.0: Qt 5.12.x <br />
-... Planned PROJ version for v0.9.0: PROJ 5.0.x
+... Planned PROJ version for v0.9.0: PROJ 6.0.x
 ... Planned Android NDK for v0.9.0: r18b (with clang instead of gcc)
 
 ²) There is no openSUSE package for polyclipping so it is build from source with Mapper.
