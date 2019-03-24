@@ -24,7 +24,7 @@ Builds are triggered automatically for commits to regular branches and for pull 
 
 ### Android
 
-The build creates an unsigned APK. Before installing to a device, it must be signed. Developers may use there developer certificate, which is usually protected by the passphrase `android`:
+The CI build creates an unsigned APK. Before installing to a device, it must be signed. Developers may use their developer certificate, which is usually protected by the passphrase `android`:
 
 ~~~
 $ SDK_APTH/build-tools/VERSION/apksigner sign --ks ~/.android/debug.keystore install-release-unsigned.apk
