@@ -1,3 +1,5 @@
+[![Build Status](https://dev.azure.com/OpenOrienteering/Mapper/_apis/build/status/Mapper?branchName=dev)](https://dev.azure.com/OpenOrienteering/Mapper/_build/latest?definitionId=2&branchName=dev)
+
 The OpenOrienteering Mapper and Superbuild Github repositories use continuous integration via Azure Pipelines on:
 
 https://dev.azure.com/OpenOrienteering/Mapper
