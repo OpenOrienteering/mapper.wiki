@@ -14,7 +14,7 @@ Builds are triggered automatically for commits to regular branches and for pull 
 
 ## CI Configurations
 
-| Build     |Android_armv7| macOS       | Linux clazy  | Linux coverage   | Linux MinGW  | Windows MinGW |
+| Build     |Android armv7| macOS       | Linux clazy  | Linux coverage   | Linux MinGW  | Windows MinGW |
 |-----------|-------------|-------------|--------------|------------------|--------------|---------------|
 | Target OS | Android     | macOS       | Ubuntu 16.04 | Ubuntu 16.04     | Windows      | Windows       |
 | Arch      | *arm v7*    | x64         | x64          | x64              | x64          | *x32*         |
