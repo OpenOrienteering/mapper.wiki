@@ -21,7 +21,7 @@ Builds are triggered automatically for commits to regular branches and for pull 
 | Host OS   | macOS 10.13 | macOS 10.13 | Ubuntu 16.04 | Ubuntu 16.04     | Ubuntu 16.04 | Windows 2019  |
 | Compiler  | clang       | AppleClang  | *clazy* 1.5  | gcc 5.4.0        | gcc 5.3.1    | gcc 7.4.0     |
 | SDK       | *Arm v7*    | XCode 10.1  |              |                  | Ubuntu MinGW | MSYS2         |
-| Config    | Release     | *Debug*     | Release      |Release+*Coverage*| Release      | Release       |
+| Config    | Release     | *Debug*     | Release      |Release + *Coverage*| Release      | Release       |
 | Qt        | 5.12        | 5.12        | 5.12         | 5.12             | 5.12         | 5.12          |
 | Tests     | no          | yes         | yes          | yes              | no           | yes           |
 | Sanitzer  | no          | no          | no           | *ubsan*          | no           | no            |
