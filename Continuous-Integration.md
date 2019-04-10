@@ -14,11 +14,20 @@ Builds are triggered automatically for commits to regular branches and for pull 
 
 ## CI Configurations
 
-- macOS: Xcode 10.1 Debug, with tests
-- Linux clazy 1.5 Release, with tests
-- Linux Coverage g++-5, with tests and coverage analysis
-- Android armv7 Release, no tests, not signed, cross build on macOS
-- MinGW x64 Windows Release build, no tests, not signed, cross build on Linux
+| Build     |Android_armv7| macOS       | Linux clazy  | Linux coverage   | Linux MinGW  | Windows MinGW |
+|-----------|-------------|-------------|--------------|------------------|--------------|---------------|
+| Target OS | Android     | macOS       | Ubuntu 16.04 | Ubuntu 16.04     | Windows      | Windows       |
+| Arch      | *arm v7*    | x64         | x64          | x64              | x64          | *x32*         |
+| Host OS   | macOS 10.13 | macOS 10.13 | Ubuntu 16.04 | Ubuntu 16.04     | Ubuntu 16.04 | Windows 2019  |
+| Compiler  | clang       | AppleClang  | *clazy* 1.5  | gcc 5.4.0        | gcc 5.3.1    | gcc 7.4.0     |
+| SDK       | *Arm v7*    | XCode 10.1  |              |                  | Ubuntu MinGW | MSYS2         |
+| Config    | Release     | *Debug*     | Release      |Release+*Coverage*| Release      | Release       |
+| Qt        | 5.12        | 5.12        | 5.12         | 5.12             | 5.12         | 5.12          |
+| Tests     | no          | yes         | yes          | yes              | no           | yes           |
+| Sanitzer  | no          | no          | no           | *ubsan*          | no           | no            |
+| Context   | Superbuild  | Superbuild  | Superbuild   | Superbuild       | Superbuild   | *native* MinGW|
+| Licensing | Superbuild  | Superbuild  | Superbuild   | Superbuild       | Superbuild   | ?             |
+| Packaging | APK         | DMG         | deb          | deb              | ZIP          | ZIP           |
 
 ## Testing the binary artifacts
 
