@@ -14,19 +14,20 @@ Builds are triggered automatically for commits to regular branches and for pull 
 
 ## CI Configurations
 
-| Build     |Android armv7| macOS      | Linux clazy |Linux coverage|Linux MinGW|Windows mingw32|Windows mingw64|
+| Build     |Android armv7| macOS      | Linux clazy |Linux coverage|Windows mingw32|Windows mingw64|Linux MinGW|
 |-----------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-| Target OS | Android     | macOS       | Ubuntu 16.04| Ubuntu 16.04| Windows     | Windows     | Windows     |
-| Arch      | *arm v7*    | x64         | x64         | x64         | x64         | *x32*       |             |
-| Host OS   | macOS 10.13 | macOS 10.13 | Ubuntu 16.04| Ubuntu 16.04| Ubuntu 16.04| Windows 2019| Windows 2019|
-| Compiler  | clang       | AppleClang  | *clazy* 1.5 | gcc 5.4.0   | gcc 5.3.1   | gcc 7.4.0   | gcc 7.4.0   |
-| SDK       | *Arm v7*    | XCode 10.1  |             |             | Ubuntu MinGW| MSYS2       | MSYS2       |
-| Config    | Release     | *Debug*     | Release  |Release + *Coverage*| Release | MSYS2      |*RelWithDebInfo*|
+| Target OS | Android     | macOS 10.13 | Ubuntu 16.04| Ubuntu 16.04| Windows     | Windows     | Windows     |
+|Target Arch| *arm v7*    | x64         | x64         | x64         | *x32*       | x64         | x64         |
+|Cross build host OS|macOS 10.13|       |             |             |             |             | Ubuntu 16.04|
+| SDK       | NDK r18b    | XCode 10.1  | Ubuntu      | Ubuntu      | MSYS2       | MSYS2       | Ubuntu MinGW|
+| Compiler  | clang       | AppleClang  | clazy 1.5   | gcc 5.4.0   | gcc 7.4.0   | gcc 8.3.0   | gcc 5.3.1   |
+| Libraries | Superbuild  | Superbuild  | Superbuild  | Superbuild  | *mingw32*   | *mingw64*   | Superbuild  |
 | Qt        | 5.12        | 5.12        | 5.12        | 5.12        | 5.12        | 5.12        | 5.12        |
-| Tests     | no          | yes         | yes         | yes         | no          | yes         | yes         |
+| Generator |Unix Makefiles|Unix Makefiles|Unix Makefiles|Unix Makefiles|*MinGW Makefiles*|*Ninja*|Unix Makefiles|
+| Config    | Release     | *Debug*     | Release  |Release + *Coverage*| Release |*RelWith DebInfo*| Release  |
 | Sanitzer  | no          | no          | no          | *ubsan*     | no          | no          | no          |
-| Context   | Superbuild  | Superbuild  | Superbuild  | Superbuild  | Superbuild  | mingw32     | mingw64     |
-| Licensing | Superbuild  | Superbuild  | Superbuild  | Superbuild  | Superbuild  | ?           | ?           |
+| Tests run | no          | yes         | yes         | yes         | yes         | yes         | no          |
+| Licensing | Superbuild  | Superbuild  | Superbuild  | Superbuild  | ?           | ?           | Superbuild  |
 | Packaging | APK         | DMG         | deb         | deb         | ZIP         | ZIP         | ZIP         |
 
 ## Testing the binary artifacts
