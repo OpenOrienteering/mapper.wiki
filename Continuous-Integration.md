@@ -1,6 +1,7 @@
 ![Azure DevOps build (dev)](https://img.shields.io/azure-devops/build/OpenOrienteering/Mapper/2/dev.svg?label=build%20%28dev%29&style=for-the-badge&logo=azure-pipelines)
 ![Azure DevOps test (dev)](https://img.shields.io/azure-devops/tests/OpenOrienteering/Mapper/2/dev.svg?label=tests%20%28dev%29&style=for-the-badge)
 ![Azure DevOps coverage (dev)](https://img.shields.io/azure-devops/coverage/OpenOrienteering/Mapper/2/dev.svg?label=coverage%20%28dev%29&style=for-the-badge)
+![GitHub Last Commit Date (dev)](https://img.shields.io/github/last-commit/openorienteering/mapper.svg?label=Last%20commit%20%28dev%29&style=for-the-badge&logo=github)
 ![GitHub Pre-Release Date](https://img.shields.io/github/release-date-pre/openorienteering/mapper.svg?label=Pre-release&style=for-the-badge&logo=github)
 
 The OpenOrienteering Mapper and Superbuild Github repositories use continuous integration via Azure Pipelines on:
