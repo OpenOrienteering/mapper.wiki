@@ -3,7 +3,7 @@ OpenOrienteering Mapper supports localization. This page gives an overview and h
  * [Present state](#present-state)
  * [Information for translators](#information-for-translators)
  * [Information for programmers](#information-for-programmers)
-
+ * [Information for maintainers](#information-for-maintainers)
 ---
 
 ## Present state
@@ -138,17 +138,21 @@ Unfortunately, the library's translation is rather incomplete at the moment. So 
 ~~~
 tr("m", "meters")
 ~~~
-    
+  
 
-## Maintaining Translations in the Build System
+# Information for maintainers
+##  Maintaining Translations in the Build System
 
   * Translations (.ts files) shall be saved in the translations directory. 
   * Translations must be added to the `Mapper_TRANS` variable in CMakeLists.txt. 
   * Translations may be updated by calling `make Mapper_translations_update` (for all translations and the template), `make Mapper_OpenOrienteering_XX_update` (for language XX), or `make Mapper_OpenOrienteering_template_update` (for the template only). 
-
-  
+  * Since weblate whitespace formatting differs from `lupdate`/`symbol_set_t`, extra care should be taken not to merge pure whitespace changes. Updates can be committed to git with:
+~~~
+git diff -U0 -w --no-color | git apply --cached --ignore-whitespace --unidiff-zero -
+~~~
 
 
 ## Merging translations
 
 Sometimes it may be useful to merge several translations into a single file, e.g. to provide a single download file which contains both Mapper and Qt translations. This can be achieved with the lconvert tool from the Qt SDK. This is a versatile tool which actually can convert a number of different formats. 
+
