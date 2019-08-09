@@ -20,9 +20,9 @@ Builds are triggered automatically for commits to regular branches and for pull 
 
 | Build     |Android       | macOS        | Linux clazy   |Linux coverage|Windows MinGW|Linux MinGW|
 |-----------|--------------|--------------|---------------|--------------|-------------|--------------|
-| Target OS | Android      | macOS 10.13  | Ubuntu 16.04  | Ubuntu 16.04 | Windows     | Windows      |
+| Target OS | Android      | macOS        | Linux         | Linux        | Windows     | Windows      |
 |Target Arch| *arm v7, arm64, x86, x86_64* | x64 | x64    | x64          | *x32*, x64  | x64          |
-|Cross build host OS|macOS 10.13|         |               |              |             | Ubuntu 16.04 |
+|Host OS image|[macOS 10.13](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/macos/macos-10.13-Readme.md)|[macOS 10.13](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/macos/macos-10.13-Readme.md)|[Ubuntu 16.04](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/linux/Ubuntu1604-README.md)|[Ubuntu 16.04](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/linux/Ubuntu1604-README.md)|[Windows Server 2019](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/win/Vs2019-Server2019-Readme.md)|[Ubuntu 16.04](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/linux/Ubuntu1604-README.md)|
 | SDK       | NDK r18b     | XCode 10.1   | Ubuntu        | Ubuntu       | MSYS2       | Ubuntu MinGW |
 | Compiler  | clang        | AppleClang   | clazy 1.5     | gcc 5.4.0    | gcc 9.1.0   | gcc 5.3.1    |
 | Libraries | Superbuild   | Superbuild   | Superbuild    | Superbuild   | Superbuild  | Superbuild   |
