@@ -45,7 +45,7 @@ Builds are triggered automatically for commits to regular branches and for pull 
 | Libraries | Superbuild   | Superbuild   | Superbuild    | Superbuild   | Superbuild  |
 | Qt        | 5.12         | 5.12         | 5.12          | 5.12         | 5.12        |
 | Generator |Unix Makefiles|Unix Makefiles|Unix Makefiles | *Ninja*   |*MSYS Makefiles*|
-| Config    | Release      | Release    |*RelWith DebInfo*|*Debug+Coverage*| Release   |
+| Config    | Release      | Release    |*RelWithDebInfo*|*Debug+Coverage*| Release   |
 | Sanitzer  | no           | no           | no            | *ubsan*      | no          |
 | Analyzers | no           | no      | *clang-tidy, iwyu* | no           | no          |
 | Tests run | no           | yes          | yes           | yes          | yes         |
