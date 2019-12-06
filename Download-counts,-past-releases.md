@@ -1,14 +1,29 @@
 These are statistics from Github Releases only, and excluding prereleases. There are no download statistics from OBS (Linux and Windows packages).
 
-# Mapper 0.7
+# GH Releases for Android, macOS, Windows
+
+(including PDF manual)
+
+| Release | Published  | Recorded   | v0.8 | v0.9 | v1.0 |
+|---------|------------|------------|------|------|------|
+| v0.8.0  | 2019-02-11 | 2019-12-06 | 5.4k |
+| v0.8.1  | 2019-03-16 | 2019-12-06 | 12k |
+| v0.8.2  | 2019-08-11 | 2019-12-06 | 5.8k |
+| v0.8.3  | 2018-10-22 | 2019-12-06 | 6.1k |
+| v0.8.4  | 2018-12-24 | 2019-12-06 | 23k |
+| v0.9.0  | 2019-10-22 | 2019-12-06 | | 5.9k |
+| master-v20191108.3 | 2019-11-08 | 2019-12-06 | | 63 |
+| master-v20191118.1 | 2019-11-18 | 2019-12-06 | | 116 |
+| master-v20191203.4 | 2019-12-03 | 2019-12-06 | | 75 |
+| v0.9.1  | 2019-12-05 | now | | ![GitHub Releases](https://img.shields.io/github/downloads/openorienteering/mapper/v0.9.1/total.svg?style=for-the-badge&label=Downloads) |
+
+# GH Releases for Android, macOS
 
 ## v0.7.0
 
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0.1/OpenOrienteering-Mapper-0.7.0.1-Android-armeabi-v7a.apk.svg)
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0.1/OpenOrienteering-Mapper-0.7.0.1-Android-x86.apk.svg)
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0/OpenOrienteering-Mapper-0.7.0-macOS.dmg.svg)
-
-# Mapper 0.6
 
 ## v0.6.8
 
