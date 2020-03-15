@@ -15,7 +15,8 @@ These are statistics from Github Releases only, and excluding prereleases. There
 | master-v20191108.3 | 2019-11-08 | 2019-12-06 | | 63 |
 | master-v20191118.1 | 2019-11-18 | 2019-12-06 | | 116 |
 | master-v20191203.4 | 2019-12-03 | 2019-12-06 | | 75 |
-| v0.9.1  | 2019-12-05 | now | | ![GitHub Releases](https://img.shields.io/github/downloads/openorienteering/mapper/v0.9.1/total.svg?style=for-the-badge&label=Downloads) |
+| v0.9.1  | 2019-12-05 | 2020-03-15 | | 12k |
+| v0.9.2  | 2020-03-15 | now | | ![GitHub Releases](https://img.shields.io/github/downloads/openorienteering/mapper/v0.9.2/total.svg?style=for-the-badge&label=Downloads) |
 
 # GH Releases for Android, macOS
 
