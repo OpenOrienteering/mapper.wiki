@@ -23,6 +23,21 @@ These are statistics from Github Releases only, and excluding prereleases. There
 
 # GH Releases for Android, macOS
 
+| Release | Published  | Recorded   | v0.6 | v0.7 |
+|---------|------------|------------|------|------|
+| v0.6.0  | 2015-12-24 | 2020-03-15 | **736** |
+| v0.6.1  | 2016-01-10 | 2020-03-15 | **2.9k** |
+| v0.6.2  | 2016-05-29 | 2020-03-15 | **496** |
+| v0.6.3  | 2016-06-19 | 2020-03-15 | **802** |
+| v0.6.4  | 2016-08-02 | 2020-03-15 | **1.0k** |
+| v0.6.5  | 2016-09-02 | 2020-03-15 | **1.1k** |
+| v0.6.6  | 2016-10-11 | 2020-03-15 | **2.0k** |
+| v0.6.7  | 2016-12-22 | 2020-03-15 | **1.7k** |
+| v0.6.8  | 2017-03-05 | 2020-03-15 | **2.8k** |
+| v0.7.0  | 2017-06-05 | 2020-03-15 | | **5.8k** |
+
+
+
 ## v0.7.0
 
 - ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0.1/OpenOrienteering-Mapper-0.7.0.1-Android-armeabi-v7a.apk.svg)
