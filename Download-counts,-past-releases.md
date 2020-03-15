@@ -19,7 +19,6 @@ These are statistics from Github Releases only, and excluding prereleases. There
 | master-v20191211.4 | 2019-12-11 | 2020-03-15 | | 191 |
 | master-v20191221.17 | 2019-12-21 | 2020-03-15 | | 275 |
 | master-v20200214.2 | 2020-02-14 | 2020-03-15 | | 215 |
-| v0.9.2  | 2020-03-15 | now | | ![GitHub Releases](https://img.shields.io/github/downloads/openorienteering/mapper/v0.9.2/total.svg?style=for-the-badge&label=Downloads) |
 
 # GH Releases for Android, macOS
 
@@ -35,68 +34,6 @@ These are statistics from Github Releases only, and excluding prereleases. There
 | v0.6.7  | 2016-12-22 | 2020-03-15 | **1.7k** |
 | v0.6.8  | 2017-03-05 | 2020-03-15 | **2.8k** |
 | v0.7.0  | 2017-06-05 | 2020-03-15 | | **5.8k** |
-
-
-
-## v0.7.0
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0.1/OpenOrienteering-Mapper-0.7.0.1-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0.1/OpenOrienteering-Mapper-0.7.0.1-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.7.0/OpenOrienteering-Mapper-0.7.0-macOS.dmg.svg)
-
-## v0.6.8
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.8/OpenOrienteering-Mapper-0.6.8-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.8/OpenOrienteering-Mapper-0.6.8-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.8/OpenOrienteering-Mapper-0.6.8-macOS-x64.dmg.svg)
-
-## v0.6.7
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.7/OpenOrienteering-Mapper-0.6.7-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.7/OpenOrienteering-Mapper-0.6.7-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.7/OpenOrienteering-Mapper-0.6.7-macOS-x64.dmg.svg)
-
-## v0.6.6
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.6/OpenOrienteering-Mapper-0.6.6-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.6/OpenOrienteering-Mapper-0.6.6-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.6/OpenOrienteering-Mapper-0.6.6-macOS-x64.dmg.svg)
-
-## v0.6.5
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.5/OpenOrienteering-Mapper-0.6.5-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.5/OpenOrienteering-Mapper-0.6.5-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.5/OpenOrienteering-Mapper-0.6.5-macOS-x64.dmg.svg)
-
-## v0.6.4
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.4/OpenOrienteering-Mapper-0.6.4-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.4/OpenOrienteering-Mapper-0.6.4-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.4/OpenOrienteering-Mapper-0.6.4-Darwin-x64.dmg.svg)
-
-## v0.6.3
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.3/OpenOrienteering-Mapper-0.6.3-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.3/OpenOrienteering-Mapper-0.6.3-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.3/OpenOrienteering-Mapper-0.6.3-Darwin-x64.dmg.svg)
-
-## v0.6.2
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.2/OpenOrienteering-Mapper-0.6.2-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.2/OpenOrienteering-Mapper-0.6.2-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.2/OpenOrienteering-Mapper-0.6.2-Darwin-x64.dmg.svg)
-
-## v0.6.1
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.1/OpenOrienteering-Mapper-0.6.1-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.1/OpenOrienteering-Mapper-0.6.1-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.1/OpenOrienteering-Mapper-0.6.1-Darwin-x64.dmg.svg)
-
-## v0.6.0
-
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.0/OpenOrienteering-Mapper-0.6.0-Android-armeabi-v7a.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.0/OpenOrienteering-Mapper-0.6.0-Android-x86.apk.svg)
-- ![](https://img.shields.io/github/downloads/openorienteering/Mapper/v0.6.0/OpenOrienteering-Mapper-0.6.0-Darwin-x64.dmg.svg)
 
 ---
 
