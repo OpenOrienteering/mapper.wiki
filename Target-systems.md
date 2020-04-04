@@ -1,8 +1,17 @@
 # Notes on target systems
 
+ * [Windows, macOS and Android packages](#windows-macos-and-android-packages)
  * [Windows and Linux packages on OBS](#windows-and-linux-unstable-packages-on-obs)
  * [Packages in Linux distributions](#packages-in-linux-distributions)
  * [Component version matrix](#component-version-matrix)
+
+## Windows, macOS and Android packages
+
+We provide the following Mapper packages for Windows, macOS and Android via GitHub Releases, built via Azure Pipelines:
+- The current stable release.
+- `master`: Beta-quality preview of the next patch release, build from the `master` branch.
+- `unstable`: Alpha-quality preview of the next feature release, build from the `dev` branch.
+
 
 ## Windows and Linux packages on OBS
 
