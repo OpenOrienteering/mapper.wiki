@@ -1,7 +1,7 @@
 # Notes on target systems
 
  * [Windows, macOS and Android packages](#windows-macos-and-android-packages)
- * [Windows and Linux packages on OBS](#windows-and-linux-unstable-packages-on-obs)
+ * [Linux packages on OBS](#windows-and-linux-unstable-packages-on-obs)
  * [Packages in Linux distributions](#packages-in-linux-distributions)
  * [Component version matrix](#component-version-matrix)
 
@@ -13,7 +13,7 @@ We provide the following Mapper packages for Windows, macOS and Android via GitH
 - `unstable`: Alpha-quality preview of the next feature release, build from the `dev` branch.
 
 
-## Windows and Linux packages on OBS
+## Linux packages on OBS
 
 We provide the following Mapper packages for a number of Linux distributions on openSUSE Build Service (OBS):
 - `openorienteering-mapper`: The current stable release.
