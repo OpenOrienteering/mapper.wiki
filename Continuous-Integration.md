@@ -10,7 +10,7 @@
 ![Azure DevOps test](https://img.shields.io/azure-devops/tests/OpenOrienteering/Mapper/2/master.svg?style=for-the-badge&logo=azure-pipelines)
 ![Azure DevOps coverage](https://img.shields.io/azure-devops/coverage/OpenOrienteering/Mapper/2/master.svg?style=for-the-badge)
 ![GitHub Last Commit Date](https://img.shields.io/github/last-commit/openorienteering/mapper/master.svg?style=for-the-badge&logo=git)
-![GitHub Commits](https://img.shields.io/github/commits-since/openorienteering/mapper/v0.9.1/master.svg?style=for-the-badge&logo=git)
+![GitHub Commits](https://img.shields.io/github/commits-since/openorienteering/mapper/v0.9.2/master.svg?style=for-the-badge&logo=git)
 
 ## Branch: dev
 
