@@ -91,7 +91,10 @@ Superbuild    | 3.x         | full C++14  | 5.12        | >= 6.4.2       | 6.x  
 Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
 --------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
 minimum       | 3.3         | full C++14  | 5.5         | 6.4.2          | 4.9         | 2.0.0       | 
-[Android](Android) >= 4.1 | 3.15.3 | NDK r19c | 5.12.5¹ | 6.4.2¹ | 6.2.0¹ | 3.0.1¹ | Azure Pipelines Superbuild
+Superbuild    |             |             | 5.12.7¹     | 6.4.2¹         | 6.3.1¹      | 3.0.4¹      |
+_[Android](Android) >= 4.1 | 3.15.3 | NDK r19c | | | | | [[Continuous Integration]]¹
+_macOS            | 3.15.3 | AppleClang 10.0.0 | | | | | [[Continuous Integration]]¹
+_Windows MinGW    | 3.14.5 | gcc 9.3.0         | | | | | [[Continuous Integration]]¹
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
 [Debian](#debian) testing | ![](https://repology.org/badge/version-only-for-repo/debian_testing/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_testing/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/gdal.svg) | OBS
@@ -102,7 +105,6 @@ minimum       | 3.3         | full C++14  | 5.5         | 6.4.2          | 4.9  
 [Fedora](#fedora) 30 | ![](https://repology.org/badge/version-only-for-repo/fedora_30/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_30/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_30/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_30/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_30/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_30/gdal.svg) | OBS
 [Fedora](#fedora) Rawhide | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 FreeBSD 12.0              | ![](https://repology.org/badge/version-only-for-repo/freebsd/cmake.svg) | clang ![](https://repology.org/badge/version-only-for-repo/freebsd/llvm.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/qt.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/gdal.svg) | [Port](https://github.com/freebsd/freebsd-ports/tree/master/graphics/openorienteering-mapper)
-macOS                     | 3.15.3 | AppleClang 10.0.0 | 5.12.5¹ | 6.4.2¹ | 6.2.0¹ | 3.0.1¹ | Azure Pipelines Superbuild
 openSUSE Leap 42.3 (end of life) | 3.5.2  | gcc 5.3.1  | 5.6.2  |  6.4.2² | 4.9.2  | 2.1.3  | OBS
 openSUSE Leap 15.0 (until November 2019) | 3.10.2 | gcc 7.3.1  | 5.9.4  |  6.4.2² | 4.9.3  | 2.2.4  | OBS
 openSUSE Leap 15.1 (until November 2020) | 3.10.2 | gcc 7.4.0  | 5.9.7  |  6.4.2² | 4.9.3  | 2.4.1 | OBS
@@ -112,7 +114,6 @@ openSUSE Tumbleweed       | ![](https://repology.org/badge/version-only-for-repo
 [Ubuntu](#ubuntu) Bionic (18.04LTS)   | 3.10.2 | gcc 8.2.0 | 5.9.5  | 6.4.2   | 4.9.3  | 2.2.3  | OBS
 [Ubuntu](#ubuntu) Cosmic (18.10)   | 3.12.1 | gcc 8.2.0 | 5.11.1  | 6.4.2   | 5.1.0  | 2.3.2  | OBS
 [Ubuntu](#ubuntu) Next (19.04) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_19_04/gdal.svg) | OBS
-Windows MinGW Release | 3.14.5 | gcc 9.1.0 | 5.12.5¹ | 6.4.2¹ | 6.2.0¹ | 3.0.1¹ | Azure Pipelines Superbuild
 Windows MinGW Dev | ![](https://repology.org/badge/version-only-for-repo/msys2_mingw/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/msys2_mingw/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/msys2_mingw/qt.svg)  | - | ![](https://repology.org/badge/version-only-for-repo/msys2_mingw/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/msys2_mingw/gdal.svg) | For development on Windows
 
 (Badges for Arch Linux, Debian, Fedora, openSUSE Tumbleed, MSYS2 by https://repology.org)
