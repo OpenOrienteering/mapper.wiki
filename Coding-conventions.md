@@ -108,6 +108,23 @@ Forget about old-school resource management with `delete`-laden destructors and 
 
 Unless interfacing with Qt (QObject ownership), consider using `std::unique_ptr`/`std::make_unique`.
 
+### Variable, class member and parameter initialization
+
+Use C++11 curly brace value and zero initialization. The preferred syntax of class member and variable initialization includes the equal sign, i.e. `T t = {}`.
+
+Examples:
+* Default parameter value. Unlike Qt, we do not repeat the parameter type name.
+```
+ColorDialog(const Map& map, const MapColor& source_color, QWidget* parent = nullptr, Qt::WindowFlags f = {});
+```
+* "Zero" parameter value for a function/method call.
+```
+editor->setText({});
+```
+* Variable and class-member init.
+```
+MapCoord snap_mark = {};
+```
 
 ### Almost always auto (AAA)
 
