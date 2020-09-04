@@ -88,13 +88,19 @@ Superbuild    | 3.x         | full C++14  | 5.12        | >= 6.4.2       | 6.x  
 
 ### Unstable builds, v0.9
 
-Target System | CMake       | C++         | Qt          | Poly- clipping | PROJ        |  GDAL       | Remark
---------------|-------------|-------------|-------------|----------------|-------------|-------------|-------------
-minimum       | 3.3         | full C++14  | 5.5         | 6.4.2          | 4.9         | 2.0.0       | 
-Superbuild    |             |             | 5.12.7¹     | 6.4.2¹         | 6.3.1¹      | 3.0.4¹      |
-_[Android](Android) >= 4.1 | 3.15.3 | NDK r19c | | | | | [[Continuous Integration]]¹
-_macOS            | 3.15.3 | AppleClang 10.0.0 | | | | | [[Continuous Integration]]¹
-_Windows MinGW    | 3.17   | gcc 9.3.0         | | | | | [[Continuous Integration]]¹
+Target System      | CMake  | C++         | Qt      | Poly- clipping | PROJ        |  GDAL       | Remark
+-------------------|--------|-------------|---------|----------------|-------------|-------------|-------------
+minimum            | 3.3    | full C++14  | 5.5     | 6.4.2          | 4.9         | 2.0.0       | 
+Superbuild         |        |             | 5.12.7¹ | 6.4.2¹         | 7.1.1¹      | 3.1.3¹      | [[Continuous Integration]]¹
+__Windows MinGW    | 3.17   | gcc 10.2.0  | | | | |
+_v0.9.3            |        |             | 5.12.7¹ | 6.4.2¹         | 6.2.1¹      | 3.0.4¹      |
+__Windows MinGW    | 3.17   | gcc 9.3.0   | | | | |
+_v0.9.2            |        |             | 5.12.7¹ | 6.4.2¹         | 6.2.1       | 3.0.4¹      |
+_v0.9.1            |        |             | 5.12.6¹ | 6.4.2¹         | 6.2.0       | 3.0.1¹      |
+_v0.9.0            |        |             | 5.12.5¹ | 6.4.2¹         | 6.2.0       | 3.0.1¹      |
+__[Android](Android) >= 4.1 | 3.15.3 | NDK r19c | | | | |
+__macOS            | 3.15.3 | AppleClang 10.0.0 | | | | |
+__Windows MinGW    | 3.17   | gcc 9.3.0   | | | | |
 [Arch Linux](#arch-linux) | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
 [Debian](#debian) 9.0     | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
 [Debian](#debian) 10.0    | 3.13.4 | gcc 8.3.0  | 5.11.3 | 6.1.3a | 5.2.0  | 2.4.0  | OBS
