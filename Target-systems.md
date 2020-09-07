@@ -91,13 +91,13 @@ Superbuild    | 3.x         | full C++14  | 5.12        | >= 6.4.2       | 6.x  
 Target System      | CMake  | C++         | Qt      | Poly- clipping | PROJ        |  GDAL       | Remark
 -------------------|--------|-------------|---------|----------------|-------------|-------------|-------------
 minimum            | 3.3    | full C++14  | 5.5     | 6.4.2          | 4.9         | 2.0.0       | 
-Superbuild         |        |             | 5.12.7¹ | 6.4.2¹         | 7.1.1¹      | 3.1.3¹      | [[Continuous Integration]]¹
+Github Release¹    |        |             | 5.12.7¹ | 6.4.2¹         | 7.1.1¹      | 3.1.3-RC1¹  | [[Continuous Integration]]¹
 __Windows MinGW    | 3.17   | gcc 10.2.0  | | | | | MinGW 8.0, NSIS 3.05
-_v0.9.3            |        |             | 5.12.7¹ | 6.4.2¹         | 6.2.1¹      | 3.0.4¹      |
+_v0.9.3            |        |             | 5.12.7¹ | 6.4.2¹         | 6.3.1¹      | 3.0.4¹      | [Superbuild v20200330](https://github.com/OpenOrienteering/superbuild/releases/tag/v20200330)
 __Windows MinGW    | 3.17   | gcc 9.3.0   | | | | | MinGW 8.0
-_v0.9.2            |        |             | 5.12.7¹ | 6.4.2¹         | 6.2.1       | 3.0.4¹      |
-_v0.9.1            |        |             | 5.12.6¹ | 6.4.2¹         | 6.2.1       | 3.0.2¹      |
-_v0.9.0            |        |             | 5.12.5¹ | 6.4.2¹         | 6.2.0       | 3.0.1¹      |
+_v0.9.2            |        |             | 5.12.7¹ | 6.4.2¹         | 6.3.1       | 3.0.4¹      | [Superbuild v20200214](https://github.com/OpenOrienteering/superbuild/releases/tag/v20200214)
+_v0.9.1            |        |             | 5.12.6¹ | 6.4.2¹         | 6.2.1       | 3.0.2¹      | [Superbuild v20191114](https://github.com/OpenOrienteering/superbuild/releases/tag/v20191114)
+_v0.9.0            |        |             | 5.12.5¹ | 6.4.2¹         | 6.2.0       | 3.0.1¹      | [Superbuild v20191019](https://github.com/OpenOrienteering/superbuild/releases/tag/v20191019)
 __[Android](Android) >= 4.1 | | NDK r19c  | | | | |
 __macOS            |        | AppleClang 10.0.0 | | | | |
 __Windows MinGW    |        | gcc 9.1.0   | | | | | MinGW 7.0, NSIS 3.04
