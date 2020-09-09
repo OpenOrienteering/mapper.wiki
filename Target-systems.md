@@ -91,7 +91,7 @@ Superbuild    | 3.x         | full C++14  | 5.12        | >= 6.4.2       | 6.x  
 Target System      | CMake  | C++         | Qt      | Poly- clipping | PROJ        |  GDAL       | Remark
 -------------------|--------|-------------|---------|----------------|-------------|-------------|-------------
 minimum            | 3.3    | full C++14  | 5.5     | 6.4.2          | 4.9         | 2.0.0       | 
-Github Release¹    |        |             | 5.12.7¹ | 6.4.2¹         | 7.1.1¹      | 3.1.3-RC1¹  | [[Continuous Integration]]¹
+Github Release¹    |        |     | 5.12.7 + qtbase_5.12.9¹ | 6.4.2¹   | 7.1.1¹      | 3.1.3¹      | [[Continuous Integration]]¹
 __Windows MinGW    | 3.17   | gcc 10.2.0  | | | | | MinGW 8.0, NSIS 3.05
 _v0.9.3            |        |             | 5.12.7¹ | 6.4.2¹         | 6.3.1¹      | 3.0.4¹      | [Superbuild v20200330](https://github.com/OpenOrienteering/superbuild/releases/tag/v20200330)
 __Windows MinGW    | 3.17   | gcc 9.3.0   | | | | | MinGW 8.0
