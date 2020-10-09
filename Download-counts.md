@@ -26,7 +26,7 @@ These are statistics from Github Releases only. There are no download statistics
 | master-v20200411.3 | 2020-04-11 | 2020-05-16 | | 190 |
 | v0.9.3  | 2020-05-16 | 2020-10-05 | | **13k** |
 | master-v20200613.1 | 2020-06-13 | 2020-09-09 | | 242 |
-| master-v20200909.2 | 2020-09-09 | now | | 131 |
+| master-v20200909.2 | 2020-09-09 | 2020-10-05 | | 131 |
 | v0.9.5  | 2020-10-05 | now | | ![GitHub Releases](https://img.shields.io/github/downloads/openorienteering/mapper/v0.9.4/total.svg?style=for-the-badge&label=Downloads) |
 
 ---
