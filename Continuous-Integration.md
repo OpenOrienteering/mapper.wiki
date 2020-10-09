@@ -10,14 +10,14 @@
 ![Azure DevOps test](https://img.shields.io/azure-devops/tests/OpenOrienteering/Mapper/2/master.svg?style=for-the-badge&logo=azure-pipelines)
 ![Azure DevOps coverage](https://img.shields.io/azure-devops/coverage/OpenOrienteering/Mapper/2/master.svg?style=for-the-badge)
 ![GitHub Last Commit Date](https://img.shields.io/github/last-commit/openorienteering/mapper/master.svg?style=for-the-badge&logo=git)
-![GitHub Commits](https://img.shields.io/github/commits-since/openorienteering/mapper/v0.9.3/master.svg?style=for-the-badge&logo=git)
+![GitHub Commits](https://img.shields.io/github/commits-since/openorienteering/mapper/v0.9.4/master.svg?style=for-the-badge&logo=git)
 
 ## Branch: dev
 
 ![Azure DevOps test](https://img.shields.io/azure-devops/tests/OpenOrienteering/Mapper/2/dev.svg?style=for-the-badge&logo=azure-pipelines)
 ![Azure DevOps coverage](https://img.shields.io/azure-devops/coverage/OpenOrienteering/Mapper/2/dev.svg?style=for-the-badge)
 ![GitHub Last Commit Date](https://img.shields.io/github/last-commit/openorienteering/mapper/dev.svg?style=for-the-badge&logo=git)
-![GitHub Commits](https://img.shields.io/github/commits-since/openorienteering/mapper/v0.9.3/dev.svg?style=for-the-badge&logo=git)
+![GitHub Commits](https://img.shields.io/github/commits-since/openorienteering/mapper/v0.9.4/dev.svg?style=for-the-badge&logo=git)
 
 ## About
 
@@ -41,11 +41,11 @@ Builds are triggered automatically for commits to regular branches and for pull 
 |Target Arch| *arm v7, arm64, x86, x86_64* | x64 | x64    | x64          | *x32*, x64  |
 |Host OS image|[macOS 10.14](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/macos/macos-10.14-Readme.md)|[macOS 10.14](https://github.com/microsoft/azure-pipelines-image-generation/blob/master/images/macos/macos-10.14-Readme.md)|[Ubuntu 18.04](https://github.com/actions/virtual-environments/blob/master/images/linux/Ubuntu1804-README.md)|[Ubuntu 18.04](https://github.com/actions/virtual-environments/blob/master/images/linux/Ubuntu1804-README.md)|[Windows Server 2019](https://github.com/actions/virtual-environments/blob/master/images/win/Windows2019-Readme.md)|
 | SDK       | NDK r19c     | XCode 10.3   | Ubuntu        | Ubuntu       | MSYS2       |
-| Compiler  | clang        | AppleClang   | clazy 1.5     | gcc 7.4.0    | gcc 9.3.0   |
+| Compiler  | clang        | AppleClang   | clazy 1.5     | gcc 7.4.0    | gcc 10.0.0  |
 | Libraries | Superbuild   | Superbuild   | Superbuild    | Superbuild   | Superbuild  |
 | Qt        | 5.12         | 5.12         | 5.12          | 5.12         | 5.12        |
 | Generator |Unix Makefiles|Unix Makefiles|Unix Makefiles | *Ninja*   |*MSYS Makefiles*|
-| Config    | Release      | Release    |*RelWithDebInfo*|*Debug+Coverage*| Release   |
+| Config    | Release      | Release    |*RelWithDebInfo*|*Debug+Coverage*| Release    |
 | Sanitzer  | no           | no           | no            | *ubsan*      | no          |
 | Analyzers | no           | no      | *clang-tidy, iwyu* | no           | no          |
 | Tests run | no           | yes          | yes           | yes          | yes         |
