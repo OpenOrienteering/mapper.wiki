@@ -165,6 +165,7 @@ OS X <= 10.7                              | 3.x   | XCode 7.0 | 5.6.2 | (6.4.2) 
 * CMake < 3.2 does not support ```BYPRODUCTS``` in ```ADD_CUSTOM_TARGET```. Solved by patch.
 * Android: LTS Qt > 5.6 (i.e. 5.9)  requires at least API level 16.
 * macOS: LTS Qt > 5.6 (i.e. 5.9)  requires at least macOS 10.10.
+* Qt < 5.6 does not provide ```QVersionNumber```.
 * Qt < 5.4 does not provide ```QTimer::singleShot(int msec, const QObject *receiver, PointerToMemberFunction method)```.
 * Qt < 5.4 does not provide ```qUtf8Printable(const QString &)```.
 * Qt < 5.4 does not provide ```QString::splitRef(...)```.
