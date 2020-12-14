@@ -121,7 +121,7 @@ ColorDialog(const Map& map, const MapColor& source_color, QWidget* parent = null
 ```
 editor->setText({});
 ```
-* Variable and class-member init.
+* Variable and class-member init. Any data type that lacks a default constructor should be initialized in this way to prevent use-before-set situation.
 ```
 MapCoord snap_mark = {};
 ```
