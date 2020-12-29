@@ -61,9 +61,10 @@ Source: https://repology.org/metapackage/openorienteering-mapper
 
 ### Fedora
 
-- [Fedora RPM Guide](https://docs.fedoraproject.org/en-US/Fedora_Draft_Documentation/0.1/html/RPM_Guide/)
+- [Fedora Packaging Guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines/)
+- [Fedora Package Sources](https://src.fedoraproject.org/)
 - [Fedora buildsystem (Koji)](http://koji.fedoraproject.org/koji/index)
-- [Fedora packages](https://apps.fedoraproject.org/packages/)
+- [Fedora RPM Guide](https://docs.fedoraproject.org/en-US/Fedora_Draft_Documentation/0.1/html/RPM_Guide/)
 - [Fedora RPM build flags](https://src.fedoraproject.org/rpms/redhat-rpm-config/blob/master/f/buildflags.md)
 - [Releases](https://en.wikipedia.org/wiki/Fedora_version_history#Version_history)
 
