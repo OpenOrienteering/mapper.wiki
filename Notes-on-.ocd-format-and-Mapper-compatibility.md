@@ -2,7 +2,7 @@ The .ocd file format for orienteering maps is a proprietary binary format partly
 
 ## Corner points
 
-On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), the corner point makes the viewer render full dash/segment length on both sides of the point. However, on dashed lines with mid-symbols (ruined fence), corner points behave like dash points. That is, only half length dash is applied around the point. Yes, it's an undocumented inconsistency. Mapper does not support corner points in v0.9.5.
+On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), the corner point makes the viewer render full dash/segment length on both sides of the point. However, on dashed lines with mid-symbols (ruined fence), corner points behave like dash points. That is, only a half-length dash is applied around the point. Yes, it's an undocumented inconsistency. Mapper does not support corner points in v0.9.5.
 
 ## Dash points
 
@@ -10,8 +10,22 @@ On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), 
 
 ## Object and area pattern rotation
 
-In .ocd all objects can be rotated, regardless of their symbol's north orientation settings. The symbol north orientation comes into play only during map rotation when objects with the "north orientation" may be excluded from the rotation while the other ones have their pattern and per-object rotation adjusted. Mapper implements the symbol north orientation as zero angle against the north. That is, there is a conceptual difference between Mapper and the .ocd feature. (issue 1926)
+In .ocd all objects can be rotated, regardless of their symbol's north orientation settings. The symbol north orientation comes into play only during map rotation when objects with the "north orientation" may be excluded from the rotation while the other ones have their pattern and per-object rotation adjusted. Mapper implements the symbol north orientation as zero angle against the north. That is, there is a conceptual difference between Mapper and the .ocd feature. ([issue 1926](https://github.com/OpenOrienteering/mapper/issues/1926))
 
 ## Cut circles in point objects
 
-TBA (issue 2003)
+TBA ([issue 2003](https://github.com/OpenOrienteering/mapper/issues/2003))
+
+## Graphic objects
+
+TBA ([issue 959](https://github.com/OpenOrienteering/mapper/issues/959))
+
+## Layout objects
+
+TBA
+
+## Parameter strings
+
+Although the parameter strings are formatted in a uniform way and the letters seem to be documented, sometimes it's unclear how to interpret the values. Namely, the docs talk about the "grid and zone" number in the scales and georeferencing string but the meaning of the number is unknown (they are neither EPSG numbers nor any other standard reference). Another instance are the omega and phi angles in the template map settings.
+
+The takeaway is that the documentation may make an impression of a complete document but there are important details missing for those who attempt a complete .ocd file import and export implementation.
