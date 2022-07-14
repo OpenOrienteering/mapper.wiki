@@ -6,6 +6,8 @@ The .ocd file format for orienteering maps is a proprietary binary format partly
 
 On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), the corner point makes the viewer render full dash/segment length on both sides of the point. However, on dashed lines with mid-symbols (ruined fence), corner points behave like dash points. That is, only a half-length dash is applied around the point. Yes, it's an undocumented inconsistency. Mapper does not support corner points in v0.9.5.
 
+![image](https://user-images.githubusercontent.com/5584406/178953291-b8cc3faf-585e-48a9-a29c-9bdb8e66d846.png)
+
 ## Dash points
 
 .ocd supports dash points at line ends. That makes the start and/or end dash half in length. It helps to make neat ellipses with the dashed lines like form line. Mapper does not allow dash points on the line ends as of v0.9.5.
