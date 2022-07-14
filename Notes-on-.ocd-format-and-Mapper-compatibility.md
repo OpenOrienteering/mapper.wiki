@@ -1,5 +1,7 @@
 The .ocd file format for orienteering maps is a proprietary binary format partly documented at `ocad.com` web pages. Given its prevalence and long history, Mapper is able to import and export maps in this file format. This page tries to complement the official format documentation, point out its undocumented features, and show where Mapper lacks functionality to support all the features.
 
+# Open questions
+
 ## Corner points
 
 On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), the corner point makes the viewer render full dash/segment length on both sides of the point. However, on dashed lines with mid-symbols (ruined fence), corner points behave like dash points. That is, only a half-length dash is applied around the point. Yes, it's an undocumented inconsistency. Mapper does not support corner points in v0.9.5.
@@ -7,10 +9,6 @@ On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), 
 ## Dash points
 
 .ocd supports dash points at line ends. That makes the start and/or end dash half in length. It helps to make neat ellipses with the dashed lines like form line. Mapper does not allow dash points on the line ends as of v0.9.5.
-
-## Object and area pattern rotation
-
-In .ocd all objects can be rotated, regardless of their symbol's north orientation settings. The symbol north orientation comes into play only during map rotation when objects with the "north orientation" may be excluded from the rotation while the other ones have their pattern and per-object rotation adjusted. Mapper implements the symbol north orientation as zero angle against the north. That is, there is a conceptual difference between Mapper and the .ocd feature. ([issue 1926](https://github.com/OpenOrienteering/mapper/issues/1926))
 
 ## Cut circles in point objects
 
@@ -26,19 +24,23 @@ TBA
 
 ## Parameter strings
 
-Although the parameter strings are formatted in a uniform way and the letters seem to be documented, sometimes it's unclear how to interpret the values. Namely, the docs talk about the "grid and zone" number in the scales and georeferencing string but the meaning of the number is unknown (they are neither EPSG numbers nor any other standard reference). Another instance are the omega and phi angles in the template map settings.
-
-## .ocd v8 icon compression
-
-The docs say that the symbol icons can be compressed when a flag bit is set. However, the compression is not specified. It turns out to be GIF variant of LZW. ([PR 1129](https://github.com/OpenOrienteering/mapper/pull/1129#issuecomment-424636822))
+Although the parameter strings are formatted in a uniform way and the letters seem to be documented, sometimes it's unclear how to interpret the values. Namely, the docs talk about the "grid and zone" number in the scales and georeferencing string but the meaning of the number is unknown (they are neither EPSG numbers nor any other standard reference). Another instance is the omega and phi angles in the template map settings.
 
 ## Area symbol irregular patterns
 
 The docs say that patterns can be distributed irregularly in an area. The distribution is controlled by `StructIrregularVarX`, `StructIrregularVarY`, `StructIrregularMinDist` `TAreaSym` members. The distribution function to make the irregular pattern has, however, not been specified.
 
+# Solved puzzles
+
+## Object and area pattern rotation
+
+In .ocd all objects can be rotated, regardless of their symbol's north orientation settings. The symbol north orientation comes into play only during map rotation when objects with the "north orientation" may be excluded from the rotation while the other ones have their pattern and per-object rotation adjusted. Mapper implements the symbol north orientation as zero angle against the north. That is, there is a **conceptual difference** between Mapper and the .ocd feature. ([issue 1926](https://github.com/OpenOrienteering/mapper/issues/1926))
+
+## .ocd v8 icon compression
+
+The docs say that the symbol icons can be compressed when a flag bit is set. However, the compression is not specified. It turns out to be GIF variant of LZW. ([PR 1129](https://github.com/OpenOrienteering/mapper/pull/1129#issuecomment-424636822))
+
 ## Object creation and modification dates
 
 The specs indicate the file structure positions and types of the data members representing the object creation and modification dates. However, the conversion function from the float to date is not specified. The hint that OCAD is written in Delphi leads to 
 https://docwiki.embarcadero.com/Libraries/Alexandria/en/System.TDateTime that indeed specifies the conversion function.
-
-The takeaway is that the documentation may make an impression of a complete document but there are important details missing for those who attempt a complete .ocd file import and export implementation.
