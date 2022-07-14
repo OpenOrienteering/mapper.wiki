@@ -12,6 +12,10 @@ On plain dashed lines (e.g. ISOM path) or solid lines with mid-symbols (fence), 
 
 .ocd supports dash points at line ends. That makes the start and/or end dash half in length. It helps to make neat ellipses with the dashed lines like form line. Mapper does not allow dash points on the line ends as of v0.9.5.
 
+Illustration of dash points at line ends:
+
+![image](https://user-images.githubusercontent.com/5584406/178954078-28f016d8-c03e-4425-9804-8a5ccad2e5f7.png)
+
 ## Cut circles in point objects
 
 TBA ([issue 2003](https://github.com/OpenOrienteering/mapper/issues/2003))
