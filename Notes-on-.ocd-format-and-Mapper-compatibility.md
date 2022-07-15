@@ -20,6 +20,10 @@ Illustration of dash points at line ends:
 
 ![image](https://user-images.githubusercontent.com/5584406/178954078-28f016d8-c03e-4425-9804-8a5ccad2e5f7.png)
 
+## Sideline cuts and virtual gaps
+
+.ocd file format supports cutting sides of double-line symbols. That is, either the left, right, or both sidelines can be removed on a part of an object without splitting the object itself. Later format versions added the possibility to cut the object without interrupting the underlying carrier line. In other words, it could be called a "centerline cut" and in the file format terminology, it's called a "virtual gap". Mapper does not support any kind of these cuts in v0.9.5 although the virtual gap feature is on the roadmap ([issue 150](https://github.com/OpenOrienteering/mapper/issues/150)).
+
 ## Cut circles in point objects
 
 TBA ([issue 2003](https://github.com/OpenOrienteering/mapper/issues/2003))
