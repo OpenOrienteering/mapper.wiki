@@ -144,6 +144,7 @@ Windows MinGW MSYS2 | | ![](https://repology.org/badge/version-only-for-repo/msy
 
 Target System        | EOL     | CMake  | C++      | Qt | Poly- clipping | PROJ | GDAL  | Remark
 ---------------------|---------|--------|-----------|--------|--------|--------|--------|-------------
+Debian 11            | 2024-07 |
 [Fedora](#fedora) 27 | 2018-11 | 3.9.3  | gcc 7.2.1 | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | 
 [Fedora](#fedora) 28 | 2019-05 | 3.11.0 | gcc 8.0.1 | 5.10.1 | 6.4.2  | 4.9.3  | 2.2.4  | 
 [Fedora](#fedora) 29 | 2019-11 | 3.14.5 | gcc 8.3.1 | 5.12.5 | 6.4.2  | 4.9.3  | 2.3.2  | 
@@ -154,12 +155,19 @@ Target System        | EOL     | CMake  | C++      | Qt | Poly- clipping | PROJ 
 [Fedora](#fedora) 34 | 2022-05 |
 [Fedora](#fedora) 35 | 2022-12 |
 [Fedora](#fedora) 36 | 2023-05 |
+[Fedora](#fedora) 37 | 2023-11 |
+[Fedora](#fedora) 38 | 2024-05 |
 openSUSE Leap 42.3   | 2019-06 | 3.5.2  | gcc 5.3.1 | 5.6.2  | 6.4.2² | 4.9.2  | 2.1.3  |
 openSUSE Leap 15.0   | 2019-12 | 3.10.2 | gcc 7.3.1 | 5.9.4  | 6.4.2² | 4.9.3  | 2.2.4  |
 openSUSE Leap 15.1   | 2021-01 | 3.10.2 | gcc 7.4.0 | 5.9.7  |  6.4.2² | 4.9.3  | 2.4.1 | OBS
 openSUSE Leap 15.2   | 2021-12 |
-openSUSE Leap 15.3   | ? |
+openSUSE Leap 15.3   | 2022-12 |
+openSUSE Leap 15.4   | 2023-11 |
 [Ubuntu](#ubuntu) Eoan (19.10) | 2020-07 | 3.13.4 | gcc 9.2.1 | 5.12.4  | 6.4.2   | 5.2.0  | 2.4.2  | OBS
+[Ubuntu](#ubuntu) Focal (20.04) | 2025-04 |
+[Ubuntu](#ubuntu) Jammy (22.04) | 2027-04 |
+[Ubuntu](#ubuntu) Kinetic(22.10) | 2023-07 |
+[Ubuntu](#ubuntu) Lobster(23.04) | 2024-01 |
 
 
 ### Limited to 0.8.x releases
