@@ -113,8 +113,9 @@ __[Android](Android) >= 4.1 | | | NDK r19c  | | | | |
 __macOS            | |        | AppleClang 10.0.0 | | | | |
 __Windows MinGW    | |        | gcc 9.1.0   | | | | | MinGW 7.0, NSIS 3.04
 [Arch Linux](#arch-linux) | | ![](https://repology.org/badge/version-only-for-repo/arch/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/arch/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/arch/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/arch/gdal.svg) | OBS, [AUR](#arch-linux)
-[Debian](#debian) 9.0     | 2022-06 | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
-[Debian](#debian) 10.0    | 2024    | 3.13.4 | gcc 8.3.0  | 5.11.3 | 6.1.3a | 5.2.0  | 2.4.0  | OBS
+[Debian](#debian) 10 | 2024-06 | 3.13.4 | gcc 8.3.0  | 5.11.3 | 6.1.3a | 5.2.0  | 2.4.0  | OBS
+[Debian](#debian) 11 | 2026-06 | 3.18.4 | gcc 10.2.1 | 5.15.2 | 6.4.2  | 7.2.1  | 3.2.2  | OBS
+[Debian](#debian) 12 | 2028-06 | 3.25.1 | gcc 12.2.0 | 5.15.8 | 6.4.2  | 9.1.1  | 3.6.2  | OBS 
 [Debian](#debian) testing (WIP) | | ![](https://repology.org/badge/version-only-for-repo/debian_testing/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_testing/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/gdal.svg) | OBS
 [Debian](#debian) unstable (WIP) | | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_unstable/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/gdal.svg) | [Debian: ![Debian](https://repology.org/badge/version-only-for-repo/debian_unstable/openorienteering-mapper.svg)](#debian)
 [Fedora](#fedora) 32 | 2021-05 | 3.17.4 | gcc 10.0.1 | 5.14.2 | 6.4.2 | 6.3.2 | 3.0.4 | OBS
@@ -144,7 +145,7 @@ Windows MinGW MSYS2 | | ![](https://repology.org/badge/version-only-for-repo/msy
 
 Target System        | EOL     | CMake  | C++      | Qt | Poly- clipping | PROJ | GDAL  | Remark
 ---------------------|---------|--------|-----------|--------|--------|--------|--------|-------------
-Debian 11            | 2024-07 |
+[Debian](#debian) 9.0     | 2022-06 | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
 [Fedora](#fedora) 27 | 2018-11 | 3.9.3  | gcc 7.2.1 | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | 
 [Fedora](#fedora) 28 | 2019-05 | 3.11.0 | gcc 8.0.1 | 5.10.1 | 6.4.2  | 4.9.3  | 2.2.4  | 
 [Fedora](#fedora) 29 | 2019-11 | 3.14.5 | gcc 8.3.1 | 5.12.5 | 6.4.2  | 4.9.3  | 2.3.2  | 
