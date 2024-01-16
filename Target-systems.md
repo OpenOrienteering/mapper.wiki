@@ -118,14 +118,13 @@ __Windows MinGW    | |        | gcc 9.1.0   | | | | | MinGW 7.0, NSIS 3.04
 [Debian](#debian) 12 | 2028-06 | 3.25.1 | gcc 12.2.0 | 5.15.8 | 6.4.2  | 9.1.1  | 3.6.2  | OBS 
 [Debian](#debian) testing (WIP) | | ![](https://repology.org/badge/version-only-for-repo/debian_testing/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_testing/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_testing/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_testing/gdal.svg) | OBS
 [Debian](#debian) unstable (WIP) | | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/debian_unstable/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/debian_unstable/gdal.svg) | [Debian: ![Debian](https://repology.org/badge/version-only-for-repo/debian_unstable/openorienteering-mapper.svg)](#debian)
-[Fedora](#fedora) 32 | 2021-05 | 3.17.4 | gcc 10.0.1 | 5.14.2 | 6.4.2 | 6.3.2 | 3.0.4 | OBS
-[Fedora](#fedora) 33 | | ![](https://repology.org/badge/version-only-for-repo/fedora_33/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_33/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_33/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_33/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_33/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_33/gdal.svg) | OBS
+[Fedora](#fedora) 38 | 2024-05 | 3.27.7 | gcc 13.2.0 | 5.15.11 | 6.4.2 | 9.1.1 | 3.6.4 |
+[Fedora](#fedora) 39 |         | 3.27.7 | gcc 13.1.0 | 5.15.11 | 6.4.2 | 9.2.1 | 3.7.3 |
 [Fedora](#fedora) Rawhide | | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/fedora_rawhide/gdal.svg) | OBS
 FreeBSD 12.0              | | ![](https://repology.org/badge/version-only-for-repo/freebsd/cmake.svg) | clang ![](https://repology.org/badge/version-only-for-repo/freebsd/llvm.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/qt.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/freebsd/gdal.svg) | [Port](https://github.com/freebsd/freebsd-ports/tree/master/graphics/openorienteering-mapper)
 openSUSE Leap 15.2   | 2021-11 | ![](https://repology.org/badge/version-only-for-repo/opensuse_leap_15_2/cmake.svg)  | gcc ![](https://repology.org/badge/version-only-for-repo/opensuse_leap_15_2/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_leap_15_2/qt.svg) | 6.4.2² | ![](https://repology.org/badge/version-only-for-repo/opensuse_leap_15_2/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/opensuse_leap_15_2/gdal.svg) | OBS
 openSUSE Tumbleweed | | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/cmake.svg)  | gcc ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/qt.svg)  |  6.4.2² | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/opensuse_tumbleweed/gdal.svg) | OBS
 [Slackware](#slackware) 14.2 | | ![](https://repology.org/badge/version-only-for-repo/slackware_14_2/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/slackware_14_2/gcc.svg) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/qt.svg) (SBo) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/polyclipping.svg) (SBo) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/proj.svg) (SBo) | ![](https://repology.org/badge/version-only-for-repo/slackbuilds/gdal.svg) (SBo) | [SlackBuilds.org](#slackware)
-[Ubuntu](#ubuntu) Bionic (18.04) (LTS) | 2023-03 | 3.10.2 | gcc 8.2.0 | 5.9.5  | 6.4.2   | 4.9.3  | 2.2.3  | OBS
 [Ubuntu](#ubuntu) Focal (20.04) (LTS)  | 2025-04 | 3.16.3 | gcc 9.30  | 5.12.8 | 6.4.2   | 6.3.1  | 3.0.4  | OBS
 [Ubuntu](#ubuntu) Groovy (20.10) | 2021-07 | ![](https://repology.org/badge/version-only-for-repo/ubuntu_20_10/cmake.svg) | gcc ![](https://repology.org/badge/version-only-for-repo/ubuntu_20_10/gcc.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_20_10/qt.svg)  | ![](https://repology.org/badge/version-only-for-repo/ubuntu_20_10/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_20_10/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/ubuntu_20_10/gdal.svg) | OBS
 vcpkg | system | recent | system | 5.15.2, 6  | ![](https://repology.org/badge/version-only-for-repo/vcpkg/polyclipping.svg) | ![](https://repology.org/badge/version-only-for-repo/vcpkg/proj.svg) | ![](https://repology.org/badge/version-only-for-repo/vcpkg/gdal.svg) | 
@@ -146,24 +145,28 @@ Windows MinGW MSYS2 | | ![](https://repology.org/badge/version-only-for-repo/msy
 Target System        | EOL     | CMake  | C++      | Qt | Poly- clipping | PROJ | GDAL  | Remark
 ---------------------|---------|--------|-----------|--------|--------|--------|--------|-------------
 [Debian](#debian) 9.0     | 2022-06 | 3.7.1  | gcc 6.3.0  | 5.7.1  | 6.1.3a | 4.9.3  | 2.1.2  | OBS
+[Debian](#debian) 10 | 2024-06 | 3.13.4 | gcc 8.3.0  | 5.11.3 | 6.1.3a | 5.2.0  | 2.4.0  | OBS
+[Debian](#debian) 11 | 2026-06 | 3.18.4 | gcc 10.2.1 | 5.15.2 | 6.4.2  | 7.2.1  | 3.2.2  | OBS
+[Debian](#debian) 12 | 2028-06 | 3.25.1 | gcc 12.2.0 | 5.15.8 | 6.4.2  | 9.1.1  | 3.6.2  | OBS 
 [Fedora](#fedora) 27 | 2018-11 | 3.9.3  | gcc 7.2.1 | 5.9.1  | 6.4.2  | 4.9.3  | 2.1.4  | 
 [Fedora](#fedora) 28 | 2019-05 | 3.11.0 | gcc 8.0.1 | 5.10.1 | 6.4.2  | 4.9.3  | 2.2.4  | 
 [Fedora](#fedora) 29 | 2019-11 | 3.14.5 | gcc 8.3.1 | 5.12.5 | 6.4.2  | 4.9.3  | 2.3.2  | 
 [Fedora](#fedora) 30 | 2020-05 | 3.17.0 | gcc 9.0.1 | 5.12.6 | 6.4.2  | 5.2.0  | 2.3.2  | OBS
 [Fedora](#fedora) 31 | 2020-11 | 3.17.0 | gcc 9.2.1 | 5.13.2 | 6.4.2  | 5.2.0  | 2.3.2  | OBS
-[Fedora](#fedora) 32 | 2021-05 |
-[Fedora](#fedora) 33 | 2021-11 |
-[Fedora](#fedora) 34 | 2022-05 |
-[Fedora](#fedora) 35 | 2022-12 |
-[Fedora](#fedora) 36 | 2023-05 |
-[Fedora](#fedora) 37 | 2023-11 |
-[Fedora](#fedora) 38 | 2024-05 |
+[Fedora](#fedora) 32 | 2021-05 | 3.17.4 | gcc 10.0.1 | 5.14.2 | 6.4.2 | 6.3.2 | 3.0.4 | OBS
+[Fedora](#fedora) 32 | 2021-05 | 3.17.4 | gcc 10.0.1 | 5.14.2 | 6.4.2 | 6.3.2 | 3.0.4 |
+[Fedora](#fedora) 33 | 2021-11 | 3.19.7 | gcc 10.3.1 | 5.15.2 | 6.4.2 | 6.3.2 | 3.1.4 |
+[Fedora](#fedora) 34 | 2022-05 | 3.20.5 | gcc 11.3.1 | 5.15.2 | 6.4.2 | 7.2.1 | 3.2.2 |
+[Fedora](#fedora) 35 | 2022-12 | 3.24.2 | gcc 12.2.0 | 5.15.2 | 6.4.2 | 8.2.1 | 3.3.3 |
+[Fedora](#fedora) 36 | 2023-05 | 3.26.3 | gcc 12.2.1 | 5.15.3 | 6.4.2 | 8.2.1 | 3.4.3 |
+[Fedora](#fedora) 37 | 2023-11 | 3.27.7 | gcc 13.2.0 | 5.15.10 | 6.4.2 | 9.0.1 | 3.6.2 |
 openSUSE Leap 42.3   | 2019-06 | 3.5.2  | gcc 5.3.1 | 5.6.2  | 6.4.2² | 4.9.2  | 2.1.3  |
 openSUSE Leap 15.0   | 2019-12 | 3.10.2 | gcc 7.3.1 | 5.9.4  | 6.4.2² | 4.9.3  | 2.2.4  |
 openSUSE Leap 15.1   | 2021-01 | 3.10.2 | gcc 7.4.0 | 5.9.7  |  6.4.2² | 4.9.3  | 2.4.1 | OBS
 openSUSE Leap 15.2   | 2021-12 |
 openSUSE Leap 15.3   | 2022-12 |
 openSUSE Leap 15.4   | 2023-11 |
+[Ubuntu](#ubuntu) Bionic (18.04) (LTS) | 2023-03 | 3.10.2 | gcc 8.2.0 | 5.9.5  | 6.4.2   | 4.9.3  | 2.2.3  | OBS
 [Ubuntu](#ubuntu) Eoan (19.10) | 2020-07 | 3.13.4 | gcc 9.2.1 | 5.12.4  | 6.4.2   | 5.2.0  | 2.4.2  | OBS
 [Ubuntu](#ubuntu) Focal (20.04) | 2025-04 |
 [Ubuntu](#ubuntu) Jammy (22.04) | 2027-04 |
